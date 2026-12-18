@@ -1,0 +1,25 @@
+# Game assets & archives (not included in repository)
+raw/
+*.zip
+symbian/sis/gamedata/
+
+# Build outputs & installers
+dist/
+*.sis
+*.sisx
+*.o
+*.a
+*.lib
+*.exe
+*.log
+*.bak
+symbian/group/ABLD.BAT
+symbian/group/*.make
+symbian/group/Makefile
+
+# Emulator binaries & debug frames
+emu/brew_emu
+emu/brew_emu_*
+emu/*.ppm
+emu/*.png
+preview_3d.png

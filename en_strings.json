@@ -1,0 +1,4221 @@
+{
+ "common.h2z": [
+  {
+   "off": 677877,
+   "len": 15,
+   "en": "Combat Knife"
+  },
+  {
+   "off": 677920,
+   "len": 7,
+   "en": "Axe"
+  },
+  {
+   "off": 677955,
+   "len": 5,
+   "en": "Blade"
+  },
+  {
+   "off": 677988,
+   "len": 6,
+   "en": "Sword"
+  },
+  {
+   "off": 678022,
+   "len": 9,
+   "en": "Handgun"
+  },
+  {
+   "off": 678032,
+   "len": 25,
+   "en": "Standard 9mm handgun."
+  },
+  {
+   "off": 678091,
+   "len": 37,
+   "en": "A very powerful .45\r\ncaliber magnum!"
+  },
+  {
+   "off": 678155,
+   "len": 8,
+   "en": "Shotgun"
+  },
+  {
+   "off": 678164,
+   "len": 69,
+   "en": "A pump-action shotgun\r\nthat hits multiple\r\nenemies at once."
+  },
+  {
+   "off": 678266,
+   "len": 90,
+   "en": "Semi-auto .223 caliber\r\nrifle. Press up/down on\r\nright stick to zoom."
+  },
+  {
+   "off": 678387,
+   "len": 79,
+   "en": "Compact 9mm machine\r\npistol. Hold attack\r\nfor rapid fire."
+  },
+  {
+   "off": 678493,
+   "len": 15,
+   "en": "Rocket Launcher"
+  },
+  {
+   "off": 678509,
+   "len": 90,
+   "en": "Zoom with up/down on\r\nright stick. Deals massive\r\ndamage in one hit."
+  },
+  {
+   "off": 678626,
+   "len": 12,
+   "en": "Mine Thrower"
+  },
+  {
+   "off": 678639,
+   "len": 58,
+   "en": "Fires mines that attach\r\nto objects and detonate."
+  },
+  {
+   "off": 678724,
+   "len": 5,
+   "en": "X-Bow"
+  },
+  {
+   "off": 678757,
+   "len": 15,
+   "en": "Hand Grenade"
+  },
+  {
+   "off": 678773,
+   "len": 76,
+   "en": "A handy explosive that\r\ndetonates a few seconds\r\nafter being thrown."
+  },
+  {
+   "off": 678876,
+   "len": 14,
+   "en": "Flash Grenade"
+  },
+  {
+   "off": 678891,
+   "len": 42,
+   "en": "Use to temporarily\r\nblind enemies."
+  },
+  {
+   "off": 678960,
+   "len": 18,
+   "en": "Infinite Launcher"
+  },
+  {
+   "off": 678979,
+   "len": 87,
+   "en": "A powerful weapon with\r\ninfinite ammo! Up/down\r\non right stick to zoom."
+  },
+  {
+   "off": 679093,
+   "len": 18,
+   "en": "Infinite Grenades"
+  },
+  {
+   "off": 679112,
+   "len": 74,
+   "en": "Unlimited grenades.\r\nYour supply won't run out,\r\neven after 1,000 throws."
+  },
+  {
+   "off": 679213,
+   "len": 22,
+   "en": "Handgun Ammo"
+  },
+  {
+   "off": 679236,
+   "len": 27,
+   "en": "A box of 9mm handgun ammo."
+  },
+  {
+   "off": 679290,
+   "len": 19,
+   "en": "Magnum Ammo"
+  },
+  {
+   "off": 679310,
+   "len": 34,
+   "en": "Ammo for a .45\r\ncaliber Magnum."
+  },
+  {
+   "off": 679371,
+   "len": 18,
+   "en": "Shotgun Shells"
+  },
+  {
+   "off": 679390,
+   "len": 47,
+   "en": "12-gauge shells.\r\nUse with your shotgun."
+  },
+  {
+   "off": 679464,
+   "len": 18,
+   "en": "Rifle Ammo"
+  },
+  {
+   "off": 679483,
+   "len": 43,
+   "en": "Ammo for any .223\r\ncaliber rifle."
+  },
+  {
+   "off": 679562,
+   "len": 22,
+   "en": "Standard 9mm ammo."
+  },
+  {
+   "off": 679611,
+   "len": 11,
+   "en": "Mine Darts"
+  },
+  {
+   "off": 679623,
+   "len": 41,
+   "en": "Mini-darts for the\r\nMine Thrower."
+  },
+  {
+   "off": 679691,
+   "len": 14,
+   "en": "Green Herb"
+  },
+  {
+   "off": 679706,
+   "len": 43,
+   "en": "Medicine that partially\r\nrestores health."
+  },
+  {
+   "off": 679776,
+   "len": 16,
+   "en": "Yellow Herb"
+  },
+  {
+   "off": 679793,
+   "len": 58,
+   "en": "Mix with a Green Herb\r\nto increase your\r\nmax health."
+  },
+  {
+   "off": 679878,
+   "len": 16,
+   "en": "Orange Herb"
+  },
+  {
+   "off": 679895,
+   "len": 71,
+   "en": "Mix with a Green Herb\r\nto fully restore\r\nyour health."
+  },
+  {
+   "off": 679993,
+   "len": 18,
+   "en": "Mixed Herb (G+Y)"
+  },
+  {
+   "off": 680012,
+   "len": 81,
+   "en": "Mixture of two herbs.\r\nIncreases max health and\r\nrestores some health."
+  },
+  {
+   "off": 680120,
+   "len": 18,
+   "en": "Mixed Herb (G+O)"
+  },
+  {
+   "off": 680139,
+   "len": 56,
+   "en": "Mixture of two herbs.\r\nFully restores health."
+  },
+  {
+   "off": 680222,
+   "len": 20,
+   "en": "Mixed Herb (G+Y+O)"
+  },
+  {
+   "off": 680243,
+   "len": 68,
+   "en": "Mixture of three herbs.\r\nIncreases and fully\r\nrestores health."
+  },
+  {
+   "off": 680338,
+   "len": 18,
+   "en": "Mixed Herb (Y+O)"
+  },
+  {
+   "off": 680357,
+   "len": 85,
+   "en": "Mixture of two herbs.\r\nMix with Green Herb to\r\nraise and heal health."
+  },
+  {
+   "off": 680469,
+   "len": 17,
+   "en": "Green Herb x2"
+  },
+  {
+   "off": 680487,
+   "len": 69,
+   "en": "Mixture of two Green\r\nHerbs. Restores a\r\nlarge amount of HP."
+  },
+  {
+   "off": 680583,
+   "len": 17,
+   "en": "Green Herb x3"
+  },
+  {
+   "off": 680601,
+   "len": 65,
+   "en": "Mixture of three Green\r\nHerbs. Fully restores\r\nyour health."
+  },
+  {
+   "off": 680693,
+   "len": 17,
+   "en": "First Aid Spray"
+  },
+  {
+   "off": 680711,
+   "len": 28,
+   "en": "Fully restores health."
+  },
+  {
+   "off": 680766,
+   "len": 14,
+   "en": "Chicken Egg"
+  },
+  {
+   "off": 680781,
+   "len": 26,
+   "en": "Restores a little health."
+  },
+  {
+   "off": 680834,
+   "len": 20,
+   "en": "Brown Chicken Egg"
+  },
+  {
+   "off": 680855,
+   "len": 27,
+   "en": "Partially restores health."
+  },
+  {
+   "off": 680909,
+   "len": 19,
+   "en": "Gold Chicken Egg"
+  },
+  {
+   "off": 680929,
+   "len": 28,
+   "en": "Fully restores health."
+  },
+  {
+   "off": 680984,
+   "len": 12,
+   "en": "Small Case"
+  },
+  {
+   "off": 680997,
+   "len": 44,
+   "en": "A small carrying case.\r\n6 x 10 (60 spaces)."
+  },
+  {
+   "off": 681068,
+   "len": 12,
+   "en": "Medium Case"
+  },
+  {
+   "off": 681081,
+   "len": 43,
+   "en": "A medium case.\r\n7 x 11 (77 spaces)."
+  },
+  {
+   "off": 681151,
+   "len": 9,
+   "en": "Lrg. Case"
+  },
+  {
+   "off": 681161,
+   "len": 43,
+   "en": "A large case.\r\n8 x 12 (96 spaces)."
+  },
+  {
+   "off": 681231,
+   "len": 10,
+   "en": "XL Case"
+  },
+  {
+   "off": 681242,
+   "len": 53,
+   "en": "The largest case available.\r\n8 x 15 (120 spaces)."
+  },
+  {
+   "off": 681322,
+   "len": 11,
+   "en": "Costume"
+  },
+  {
+   "off": 681334,
+   "len": 23,
+   "en": "Your default outfit."
+  },
+  {
+   "off": 681384,
+   "len": 14,
+   "en": "Tactical Vest"
+  },
+  {
+   "off": 681399,
+   "len": 18,
+   "en": "Cuts damage 10%%"
+  },
+  {
+   "off": 681444,
+   "len": 15,
+   "en": "Iron Vest"
+  },
+  {
+   "off": 681460,
+   "len": 18,
+   "en": "Cuts damage 20%%"
+  },
+  {
+   "off": 681505,
+   "len": 14,
+   "en": "Hybrid Vest"
+  },
+  {
+   "off": 681520,
+   "len": 18,
+   "en": "Cuts damage 30%%"
+  },
+  {
+   "off": 681565,
+   "len": 19,
+   "en": "Emblem (Right)"
+  },
+  {
+   "off": 681585,
+   "len": 44,
+   "en": "Right half of an\r\nemblem with a crest."
+  },
+  {
+   "off": 681656,
+   "len": 19,
+   "en": "Emblem (Left)"
+  },
+  {
+   "off": 681676,
+   "len": 45,
+   "en": "Left half of an\r\nemblem with a crest."
+  },
+  {
+   "off": 681748,
+   "len": 15,
+   "en": "Hexagon Emblem"
+  },
+  {
+   "off": 681764,
+   "len": 61,
+   "en": "Hexagonal object with\r\na crest. Opens the\r\nvalley gate."
+  },
+  {
+   "off": 681852,
+   "len": 15,
+   "en": "Insignia Key"
+  },
+  {
+   "off": 681868,
+   "len": 70,
+   "en": "Key with a unique crest\r\non the tip. Opens the\r\nvillage house door."
+  },
+  {
+   "off": 681965,
+   "len": 16,
+   "en": "Dungeon Key"
+  },
+  {
+   "off": 681982,
+   "len": 48,
+   "en": "Key that opens the\r\nunderground prison door."
+  },
+  {
+   "off": 682057,
+   "len": 16,
+   "en": "Castle Gate Key"
+  },
+  {
+   "off": 682074,
+   "len": 76,
+   "en": "Key with a goat motif.\r\nThis key opens the\r\ncastle's main gate."
+  },
+  {
+   "off": 682177,
+   "len": 11,
+   "en": "Old Key"
+  },
+  {
+   "off": 682189,
+   "len": 62,
+   "en": "A reddish-brown key\r\nused to open locked\r\ndoors."
+  },
+  {
+   "off": 682278,
+   "len": 8,
+   "en": "Spinel"
+  },
+  {
+   "off": 682287,
+   "len": 54,
+   "en": "Though small in size,\r\nit appears to have\r\nsome value."
+  },
+  {
+   "off": 682368,
+   "len": 11,
+   "en": "Velvet Blue"
+  },
+  {
+   "off": 682380,
+   "len": 54,
+   "en": "Though small in size,\r\nit appears to have\r\nsome value."
+  },
+  {
+   "off": 682461,
+   "len": 4,
+   "en": "Ruby"
+  },
+  {
+   "off": 682466,
+   "len": 29,
+   "en": "A large, precious\r\ngemstone."
+  },
+  {
+   "off": 682522,
+   "len": 15,
+   "en": "Watch (dirty)"
+  },
+  {
+   "off": 682538,
+   "len": 62,
+   "en": "A very dirty timepiece.\r\nIt doesn't look very\r\nvaluable."
+  },
+  {
+   "off": 682627,
+   "len": 15,
+   "en": "Antique Pipe"
+  },
+  {
+   "off": 682643,
+   "len": 65,
+   "en": "There's a design on\r\nthis pipe. Let's hope\r\nit has some value."
+  },
+  {
+   "off": 682735,
+   "len": 19,
+   "en": "5-Pearl Bangle"
+  },
+  {
+   "off": 682755,
+   "len": 47,
+   "en": "An intricate ornament.\r\nLooks quite valuable."
+  },
+  {
+   "off": 682829,
+   "len": 13,
+   "en": "Amber Ring"
+  },
+  {
+   "off": 682843,
+   "len": 84,
+   "en": "An old ring with lots\r\nof history. Let's hope\r\nit holds some value."
+  },
+  {
+   "off": 682954,
+   "len": 15,
+   "en": "Gold Bangle"
+  },
+  {
+   "off": 682970,
+   "len": 67,
+   "en": "A gold bangle with a\r\nlovely design etched\r\naround it."
+  },
+  {
+   "off": 683064,
+   "len": 20,
+   "en": "Socketed Mask"
+  },
+  {
+   "off": 683085,
+   "len": 62,
+   "en": "A mask with 3 sockets.\r\nIt looks like things\r\ncan fit inside."
+  },
+  {
+   "off": 683174,
+   "len": 10,
+   "en": "Green Gem"
+  },
+  {
+   "off": 683185,
+   "len": 59,
+   "en": "Marks on it suggest it\r\nonce fit inside\r\nsomething else."
+  },
+  {
+   "off": 683271,
+   "len": 13,
+   "en": "Purple Gem"
+  },
+  {
+   "off": 683285,
+   "len": 59,
+   "en": "Marks on it suggest it\r\nonce fit inside\r\nsomething else."
+  },
+  {
+   "off": 683371,
+   "len": 12,
+   "en": "Orange Gem"
+  },
+  {
+   "off": 683384,
+   "len": 59,
+   "en": "Marks on it suggest it\r\nonce fit inside\r\nsomething else."
+  },
+  {
+   "off": 683470,
+   "len": 17,
+   "en": "Mask + Green Gem"
+  },
+  {
+   "off": 683488,
+   "len": 38,
+   "en": "A mask with one gem\r\nset into it."
+  },
+  {
+   "off": 683553,
+   "len": 17,
+   "en": "Mask + Purple Gem"
+  },
+  {
+   "off": 683571,
+   "len": 39,
+   "en": "A mask with one gem\r\nset into it."
+  },
+  {
+   "off": 683637,
+   "len": 17,
+   "en": "Mask + Orange Gem"
+  },
+  {
+   "off": 683655,
+   "len": 39,
+   "en": "A mask with one gem\r\nset into it."
+  },
+  {
+   "off": 683721,
+   "len": 14,
+   "en": "Mask + G+P"
+  },
+  {
+   "off": 683736,
+   "len": 41,
+   "en": "A mask with two gems\r\nset into it."
+  },
+  {
+   "off": 683804,
+   "len": 14,
+   "en": "Mask + G+O"
+  },
+  {
+   "off": 683819,
+   "len": 41,
+   "en": "A mask with two gems\r\nset into it."
+  },
+  {
+   "off": 683887,
+   "len": 14,
+   "en": "Mask + P+O"
+  },
+  {
+   "off": 683902,
+   "len": 40,
+   "en": "A mask with two gems\r\nset into it."
+  },
+  {
+   "off": 683969,
+   "len": 16,
+   "en": "Mask + O+G+P"
+  },
+  {
+   "off": 683986,
+   "len": 43,
+   "en": "A mask with three gems\r\nset into it."
+  },
+  {
+   "off": 684056,
+   "len": 18,
+   "en": "Socketed Crown"
+  },
+  {
+   "off": 684075,
+   "len": 63,
+   "en": "A crown with 3 sockets.\r\nIt looks like things\r\ncan fit inside."
+  },
+  {
+   "off": 684165,
+   "len": 15,
+   "en": "Crown Jewel"
+  },
+  {
+   "off": 684181,
+   "len": 59,
+   "en": "Marks on it suggest it\r\nonce fit inside\r\nsomething else."
+  },
+  {
+   "off": 684267,
+   "len": 14,
+   "en": "Royal Insignia"
+  },
+  {
+   "off": 684282,
+   "len": 59,
+   "en": "Marks on it suggest it\r\nonce fit inside\r\nsomething else."
+  },
+  {
+   "off": 684368,
+   "len": 16,
+   "en": "Jeweled Crown"
+  },
+  {
+   "off": 684385,
+   "len": 38,
+   "en": "A crown with two\r\njewels set into it."
+  },
+  {
+   "off": 684450,
+   "len": 19,
+   "en": "Crown w/ Insignia"
+  },
+  {
+   "off": 684470,
+   "len": 42,
+   "en": "A crown adorned with\r\nthe Royal Insignia."
+  },
+  {
+   "off": 684539,
+   "len": 18,
+   "en": "Salazar Fam. Crown"
+  },
+  {
+   "off": 684558,
+   "len": 65,
+   "en": "A complete crown with\r\nall jewels and the\r\nRoyal Insignia."
+  },
+  {
+   "off": 684650,
+   "len": 16,
+   "en": "Playing Manual 1"
+  },
+  {
+   "off": 684694,
+   "len": 27,
+   "en": "Info on Ashley"
+  },
+  {
+   "off": 684749,
+   "len": 16,
+   "en": "Playing Manual 2"
+  },
+  {
+   "off": 684793,
+   "len": 7,
+   "en": "Alert!"
+  },
+  {
+   "off": 684828,
+   "len": 14,
+   "en": "Anonymous Note"
+  },
+  {
+   "off": 684870,
+   "len": 22,
+   "en": "Closure of the Church"
+  },
+  {
+   "off": 684920,
+   "len": 16,
+   "en": "Playing Manual 3"
+  },
+  {
+   "off": 684964,
+   "len": 18,
+   "en": "Capture Luis Sera"
+  },
+  {
+   "off": 685010,
+   "len": 19,
+   "en": "Luis' Memo"
+  },
+  {
+   "off": 685057,
+   "len": 21,
+   "en": "Luis' Memo 2"
+  },
+  {
+   "off": 685106,
+   "len": 20,
+   "en": "Notes on Grenades"
+  },
+  {
+   "off": 685154,
+   "len": 22,
+   "en": "Mine Thrower Manual"
+  },
+  {
+   "off": 685204,
+   "len": 17,
+   "en": "Attache Case Memo"
+  },
+  {
+   "off": 685249,
+   "len": 13,
+   "en": "Firepower"
+  },
+  {
+   "off": 685263,
+   "len": 66,
+   "en": "Damage to enemies increases\r\nby %s. (Handgun power = 1.0)."
+  },
+  {
+   "off": 685356,
+   "len": 7,
+   "en": "Range"
+  },
+  {
+   "off": 685364,
+   "len": 66,
+   "en": "Increases max range by %s.\r\n(Distance in meters)."
+  },
+  {
+   "off": 685457,
+   "len": 15,
+   "en": "Long Range"
+  },
+  {
+   "off": 685500,
+   "len": 10,
+   "en": "Capacity"
+  },
+  {
+   "off": 685511,
+   "len": 55,
+   "en": "Increases ammo capacity\r\nby %s rounds."
+  },
+  {
+   "off": 685593,
+   "len": 7,
+   "en": "Size"
+  },
+  {
+   "off": 685601,
+   "len": 31,
+   "en": "Decreases case size\r\nby %s."
+  },
+  {
+   "off": 685659,
+   "len": 20,
+   "en": "Firing Speed"
+  },
+  {
+   "off": 685680,
+   "len": 60,
+   "en": "Firing speed increases %s.\r\n(1.0 = 1 sec per shot)."
+  },
+  {
+   "off": 685767,
+   "len": 17,
+   "en": "Reload Speed"
+  },
+  {
+   "off": 685785,
+   "len": 69,
+   "en": "Reload speed increases %s.\r\n(1.0 = 1 sec to reload)."
+  },
+  {
+   "off": 685881,
+   "len": 8,
+   "en": "Piercing"
+  },
+  {
+   "off": 685890,
+   "len": 45,
+   "en": "Enemy piercing ability\r\nincreases %s."
+  },
+  {
+   "off": 685962,
+   "len": 14,
+   "en": "Shot Speed"
+  },
+  {
+   "off": 685977,
+   "len": 44,
+   "en": "Increases shot velocity\r\nby %s."
+  },
+  {
+   "off": 686048,
+   "len": 15,
+   "en": "Blast Range"
+  },
+  {
+   "off": 686064,
+   "len": 31,
+   "en": "Increases blast range\r\nby %s."
+  },
+  {
+   "off": 686122,
+   "len": 13,
+   "en": "Critical Hit"
+  },
+  {
+   "off": 686136,
+   "len": 46,
+   "en": "Critical hit rate\r\nincreases %s."
+  },
+  {
+   "off": 686209,
+   "len": 18,
+   "en": "Infinite Ammo"
+  },
+  {
+   "off": 686228,
+   "len": 37,
+   "en": "The weapon now has\r\ninfinite ammo!"
+  },
+  {
+   "off": 686292,
+   "len": 17,
+   "en": "Blast Radius"
+  },
+  {
+   "off": 686310,
+   "len": 46,
+   "en": "Increases blast radius\r\nby %s."
+  },
+  {
+   "off": 686383,
+   "len": 12,
+   "en": "Disposable"
+  },
+  {
+   "off": 686951,
+   "len": 120,
+   "en": "Caution: If you changed\r\nyour control settings,\r\ninfo may differ from\r\nwhat is written here."
+  },
+  {
+   "off": 687072,
+   "len": 127,
+   "en": "  *Aiming & Shooting*\r\nPress ZR Button to ready\r\nyour weapon, then use the\r\nD-Pad to aim freely."
+  },
+  {
+   "off": 687200,
+   "len": 128,
+   "en": "  *Knife*\r\nPress ZL Button to ready\r\nyour knife and Button 2\r\nto attack. The knife is\r\nseparate from other guns."
+  },
+  {
+   "off": 687329,
+   "len": 74,
+   "en": "  *Run & Walk*\r\nPress and hold Button 2\r\nto run, release to walk."
+  },
+  {
+   "off": 687404,
+   "len": 118,
+   "en": "  *Actions*\r\nWhen a prompt such as\r\n\"Action: Open\" appears,\r\npress Button 2 to\r\nperform the action."
+  },
+  {
+   "off": 687549,
+   "len": 161,
+   "en": "Name: Ashley Graham (20)\r\nDaughter of the U.S.\r\nPresident.\r\nShe was kidnapped by an\r\nunidentified group on her\r\nway home from college."
+  },
+  {
+   "off": 687711,
+   "len": 116,
+   "en": "The motives behind the\r\nkidnapping remain unclear.\r\nStill, reliable intel\r\npoints to the culprit."
+  },
+  {
+   "off": 687828,
+   "len": 160,
+   "en": "Only a select few know of\r\nthe kidnapping. It is kept\r\nsecret mostly because the\r\nmastermind has yet to be\r\ndetermined."
+  },
+  {
+   "off": 687989,
+   "len": 188,
+   "en": "Intelligence reports\r\nAshley was spotted\r\nsomewhere in Europe.\r\nUntil we know who is\r\nbehind this, I don't\r\nknow what to believe."
+  },
+  {
+   "off": 688205,
+   "len": 71,
+   "en": "  *Reload*\r\nReload your weapon by\r\npressing the ZR Button\r\nonce."
+  },
+  {
+   "off": 688277,
+   "len": 115,
+   "en": "  *Melee Attack*\r\nTo strike an enemy up\r\nclose, approach them and\r\npress the Action Button."
+  },
+  {
+   "off": 688393,
+   "len": 137,
+   "en": "  *Status Screen*\r\nPress Button 3 to open\r\nthe Status Screen. Here\r\nyou can check your\r\nweapons and healing\r\nitems."
+  },
+  {
+   "off": 688531,
+   "len": 117,
+   "en": "  *Options*\r\nPress the HOME Button to\r\nopen the Options menu.\r\nYou can adjust sound and\r\ncontrols here."
+  },
+  {
+   "off": 688676,
+   "len": 163,
+   "en": "Word has it an American\r\ngovernment agent is here\r\ninvestigating the village.\r\nDo not let this American\r\ncontact the prisoner."
+  },
+  {
+   "off": 688840,
+   "len": 178,
+   "en": "For those who don't know,\r\nthe prisoner is held in\r\nan abandoned house past\r\nthe farm. When ready,\r\nwe will move him to a\r\nsafe area in the valley."
+  },
+  {
+   "off": 689019,
+   "len": 118,
+   "en": "Until then, keep the\r\nAmerican away from the\r\nprisoner.\r\n\r\nStay vigilant, friends!\r\n-Chief Bitores Mendez"
+  },
+  {
+   "off": 689166,
+   "len": 126,
+   "en": "There is an important\r\nitem hidden by the falls.\r\nIf you can reach it, you\r\nshould be able to get\r\nAshley out of the church."
+  },
+  {
+   "off": 689293,
+   "len": 124,
+   "en": "I'll warn you, the road\r\nto the church won't be a\r\nwalk in the park. They've\r\nbred something they call\r\n\"El Gigante.\""
+  },
+  {
+   "off": 689418,
+   "len": 112,
+   "en": "As for what's happening\r\nto your body... If I\r\ncould help you, I would.\r\nBut it's beyond my power."
+  },
+  {
+   "off": 689559,
+   "len": 112,
+   "en": "About the two fugitives:\r\ncapturing Luis is our top\r\npriority. We will deal\r\nwith the American afterward."
+  },
+  {
+   "off": 689672,
+   "len": 170,
+   "en": "What Luis stole from us\r\nis far more vital than the\r\ngirl. Without it, she is\r\nuseless. We must recover\r\nit and see our plan\r\nthrough to the end."
+  },
+  {
+   "off": 689843,
+   "len": 122,
+   "en": "If it falls into the wrong\r\nhands, the world will be\r\nfar different from the one\r\nLord Saddler envisioned."
+  },
+  {
+   "off": 689966,
+   "len": 141,
+   "en": "We must prevent this at\r\nall costs. To ensure the\r\nagent cannot reach her, I\r\nlocked the church door\r\nwhere she is being held."
+  },
+  {
+   "off": 690108,
+   "len": 111,
+   "en": "Still, the same blood\r\nflows through our veins.\r\nIt is only a matter of\r\ntime before he joins us."
+  },
+  {
+   "off": 690246,
+   "len": 79,
+   "en": "  *Ashley*\r\nPress Button 4 to make\r\nAshley wait or follow\r\nyou."
+  },
+  {
+   "off": 690326,
+   "len": 106,
+   "en": "  *Ashley's Health*\r\nYou can use recovery\r\nitems not only on Leon,\r\nbut also on Ashley."
+  },
+  {
+   "off": 690433,
+   "len": 101,
+   "en": "  *Protecting Ashley*\r\nThe mission fails if\r\nAshley dies or is carried\r\naway by an enemy."
+  },
+  {
+   "off": 690563,
+   "len": 42,
+   "en": "I confirm Sera has\r\nentered the Castle."
+  },
+  {
+   "off": 690606,
+   "len": 131,
+   "en": "That he returned after\r\nescaping makes me doubt\r\nhis motives. Still, we\r\nmust seize this chance\r\nto capture him."
+  },
+  {
+   "off": 690738,
+   "len": 57,
+   "en": "We'll get the other two\r\nAmericans after we catch\r\nSera."
+  },
+  {
+   "off": 690796,
+   "len": 172,
+   "en": "He also took vaccines when\r\nhe stole our samples. The\r\nvaccines matter little, but\r\nwe must get the sample\r\nback at all costs. It is\r\nour very life."
+  },
+  {
+   "off": 690969,
+   "len": 76,
+   "en": "I sense someone else from\r\nthat group is involved in\r\nthis affair."
+  },
+  {
+   "off": 691046,
+   "len": 146,
+   "en": "If the \"sample\" falls into\r\nanother party's hands, our\r\ndreamed world will never\r\ncome to be. We must catch\r\nSera at once."
+  },
+  {
+   "off": 691218,
+   "len": 159,
+   "en": "There are parasites able\r\nto control their hosts.\r\nBiologists know this well,\r\nyet little is understood\r\nabout how it actually\r\nworks."
+  },
+  {
+   "off": 691378,
+   "len": 117,
+   "en": "By studying these specific\r\nparasites, we may find\r\nclues on how the power of\r\nLas Plagas works."
+  },
+  {
+   "off": 691496,
+   "len": 70,
+   "en": "And perhaps learn more\r\nabout Las Plagas' victims,\r\nthe Ganados."
+  },
+  {
+   "off": 691567,
+   "len": 126,
+   "en": "Dicrocoelium: Once this\r\nparasite's larva reaches\r\nan ant's esophagus, it\r\nalters the ant's\r\nbehavior."
+  },
+  {
+   "off": 691694,
+   "len": 144,
+   "en": "When temperatures drop in\r\nthe evening, the infected\r\nant climbs a plant and\r\nclamps onto a leaf with\r\nits mandibles."
+  },
+  {
+   "off": 691839,
+   "len": 113,
+   "en": "Galactosomum: This\r\nparasite's larva lives\r\ninside the brains of fish\r\nlike catfish and\r\nclownfish."
+  },
+  {
+   "off": 691953,
+   "len": 111,
+   "en": "Once infected, the fish\r\nswims to the surface until\r\nit is eaten by seagulls."
+  },
+  {
+   "off": 692065,
+   "len": 153,
+   "en": "Leucochloridium: This\r\nparasite's spore grows in\r\nsnail tentacles. They are\r\nbrightly colored and pulse\r\njust like a worm."
+  },
+  {
+   "off": 692219,
+   "len": 121,
+   "en": "Amazingly, the infected\r\nsnail climbs to the top of\r\na leaf where predators can\r\neasily spot it."
+  },
+  {
+   "off": 692363,
+   "len": 130,
+   "en": "The first castellan buried\r\nLas Plagas deep beneath\r\nthe castle. When unearthed,\r\nonly fossilized remains\r\nwere left."
+  },
+  {
+   "off": 692494,
+   "len": 177,
+   "en": "Though they seemed\r\nfossilized, they survived\r\ndormant as spores. Soon,\r\nvillagers inhaled them,\r\nand the parasites awakened\r\nin their bodies."
+  },
+  {
+   "off": 692672,
+   "len": 99,
+   "en": "That is how Las Plagas\r\nreturned.\r\n\r\nAs I write this, the\r\nexcavation continues."
+  },
+  {
+   "off": 692772,
+   "len": 119,
+   "en": "God only knows how many\r\nPlagas have revived, or\r\nhow many countless Ganados\r\nhave been created."
+  },
+  {
+   "off": 692892,
+   "len": 134,
+   "en": "This inhuman activity must\r\nstop. If they aren't\r\nstopped, people worldwide\r\ncould fall victim to this\r\ncult."
+  },
+  {
+   "off": 693053,
+   "len": 140,
+   "en": "Hand grenades are great\r\nfor wiping out groups.\r\n\r\nBe sure to throw them far\r\nenough, or you'll get\r\ncaught in the blast."
+  },
+  {
+   "off": 693194,
+   "len": 140,
+   "en": "Flash grenades are handy\r\nin tight spaces or when\r\nyou're surrounded and\r\ncan't use regular\r\ngrenades."
+  },
+  {
+   "off": 693335,
+   "len": 125,
+   "en": "These two grenade types\r\nhave different effects.\r\nChoose wisely before you\r\nthrow!"
+  },
+  {
+   "off": 693489,
+   "len": 68,
+   "en": "The Mine Thrower excels\r\nat precise, delayed\r\nexplosions."
+  },
+  {
+   "off": 693558,
+   "len": 133,
+   "en": "Its special ammo sticks to\r\na target and explodes in\r\n3 seconds. Stay clear of\r\nthe blast radius."
+  },
+  {
+   "off": 693721,
+   "len": 107,
+   "en": "The Attache Case lets you\r\narrange items to make room\r\nfor supplies you need."
+  },
+  {
+   "off": 693829,
+   "len": 98,
+   "en": "When you have multiples of\r\nan item, select \"Combine\"\r\nto merge them together."
+  },
+  {
+   "off": 693928,
+   "len": 94,
+   "en": "If you have too many items\r\nand can't carry more,\r\nremember to use \"Discard\"\r\nor \"Sell\"."
+  },
+  {
+   "off": 1347126,
+   "len": 15,
+   "en": "Training Ground"
+  },
+  {
+   "off": 1347142,
+   "len": 8,
+   "en": "Village"
+  },
+  {
+   "off": 1347151,
+   "len": 71,
+   "en": "Take down as many foes as\r\nyou can before the\r\nchopper arrives!"
+  },
+  {
+   "off": 1347242,
+   "len": 8,
+   "en": "Village"
+  },
+  {
+   "off": 1347251,
+   "len": 80,
+   "en": "Take down as many foes as\r\nyou can with your Shotgun!\r\nWatch your ammo!"
+  },
+  {
+   "off": 1347343,
+   "len": 11,
+   "en": "Lethal Body"
+  },
+  {
+   "off": 1347360,
+   "len": 59,
+   "en": "Brawl! Defeat all enemies\r\nwithin the boundary!"
+  },
+  {
+   "off": 1347431,
+   "len": 19,
+   "en": "Pincer Movement"
+  },
+  {
+   "off": 1347451,
+   "len": 9,
+   "en": "Waterfall"
+  },
+  {
+   "off": 1347461,
+   "len": 55,
+   "en": "Watch out in the fog,\r\nas it limits your vision!"
+  },
+  {
+   "off": 1347528,
+   "len": 18,
+   "en": "Marksman's Hand"
+  },
+  {
+   "off": 1347547,
+   "len": 4,
+   "en": "Mine"
+  },
+  {
+   "off": 1347552,
+   "len": 78,
+   "en": "Take out your enemies\r\nfrom this vantage point!\r\nDon't let them get close!"
+  },
+  {
+   "off": 1347642,
+   "len": 17,
+   "en": "The Crucial Shot"
+  },
+  {
+   "off": 1347660,
+   "len": 6,
+   "en": "Church"
+  },
+  {
+   "off": 1347667,
+   "len": 74,
+   "en": "No extra ammo here, so\r\nmake the best of what\r\nyou've got!"
+  },
+  {
+   "off": 1347753,
+   "len": 12,
+   "en": "Deadly Road"
+  },
+  {
+   "off": 1347766,
+   "len": 9,
+   "en": "Waterfall"
+  },
+  {
+   "off": 1347776,
+   "len": 63,
+   "en": "Defeat every enemy in\r\nyour path and reach\r\nthe exit!"
+  },
+  {
+   "off": 1347851,
+   "len": 17,
+   "en": "Foggy Escort"
+  },
+  {
+   "off": 1347874,
+   "len": 73,
+   "en": "Get Ashley to the exit\r\nbefore time runs out!\r\nBeware the fog!"
+  },
+  {
+   "off": 1347959,
+   "len": 16,
+   "en": "Night of Plagas"
+  },
+  {
+   "off": 1347976,
+   "len": 8,
+   "en": "Village"
+  },
+  {
+   "off": 1347985,
+   "len": 77,
+   "en": "Las Plagas is infecting\r\neveryone! Take them all\r\ndown before the heli!"
+  },
+  {
+   "off": 1348074,
+   "len": 20,
+   "en": "Nowhere to Hide"
+  },
+  {
+   "off": 1348095,
+   "len": 19,
+   "en": "Barricaded Cabin"
+  },
+  {
+   "off": 1348115,
+   "len": 69,
+   "en": "No safe place to hide\r\nAshley! Protect her\r\nwith your life!"
+  },
+  {
+   "off": 1348196,
+   "len": 17,
+   "en": "Giant's Shadow"
+  },
+  {
+   "off": 1348214,
+   "len": 4,
+   "en": "Mine"
+  },
+  {
+   "off": 1348219,
+   "len": 71,
+   "en": "A roar echoes in the fog!\r\nCan you defeat El\r\nGigante in time?"
+  },
+  {
+   "off": 1348302,
+   "len": 28,
+   "en": "Army of Chainsaws"
+  },
+  {
+   "off": 1348331,
+   "len": 8,
+   "en": "Village"
+  },
+  {
+   "off": 1348340,
+   "len": 54,
+   "en": "The worst maniac of all:\r\nthe Chainsaw Man!"
+  },
+  {
+   "off": 1348406,
+   "len": 9,
+   "en": "Handgun"
+  },
+  {
+   "off": 1348416,
+   "len": 16,
+   "en": "Battlements"
+  },
+  {
+   "off": 1348433,
+   "len": 79,
+   "en": "Armed with only a handgun,\r\nuse everything you learned\r\nto take them all out!"
+  },
+  {
+   "off": 1348524,
+   "len": 14,
+   "en": "Total Control"
+  },
+  {
+   "off": 1348539,
+   "len": 21,
+   "en": "Audience Chamber"
+  },
+  {
+   "off": 1348561,
+   "len": 84,
+   "en": "Fight the Ganados in this\r\nnarrow hall. Take them all\r\ndown before time's up!"
+  },
+  {
+   "off": 1348657,
+   "len": 9,
+   "en": "Guardian"
+  },
+  {
+   "off": 1348667,
+   "len": 21,
+   "en": "Audience Chamber"
+  },
+  {
+   "off": 1348689,
+   "len": 71,
+   "en": "Ashley is locked in the\r\ndungeon! Rescue her\r\nbefore time runs out!"
+  },
+  {
+   "off": 1348772,
+   "len": 19,
+   "en": "Countdown"
+  },
+  {
+   "off": 1348792,
+   "len": 16,
+   "en": "Battlements"
+  },
+  {
+   "off": 1348809,
+   "len": 80,
+   "en": "Using only the Magnum,\r\ntake down all enemies,\r\nbut watch out for Ashley!"
+  },
+  {
+   "off": 1348901,
+   "len": 8,
+   "en": "Gunfight"
+  },
+  {
+   "off": 1348910,
+   "len": 17,
+   "en": "Watch Corridor"
+  },
+  {
+   "off": 1348928,
+   "len": 48,
+   "en": "You vs. Ganados armed\r\nwith bows! Take 'em out!"
+  },
+  {
+   "off": 1348988,
+   "len": 16,
+   "en": "The Great Rescue"
+  },
+  {
+   "off": 1349005,
+   "len": 16,
+   "en": "Battlements"
+  },
+  {
+   "off": 1349022,
+   "len": 59,
+   "en": "Take the enemy's key and\r\nhead to the exit with\r\nAshley!"
+  },
+  {
+   "off": 1349093,
+   "len": 10,
+   "en": "Bombard"
+  },
+  {
+   "off": 1349104,
+   "len": 14,
+   "en": "Central Hall"
+  },
+  {
+   "off": 1349119,
+   "len": 75,
+   "en": "Use your massive stock of\r\ngrenades to rain down\r\ndestruction in the hall."
+  },
+  {
+   "off": 1349206,
+   "len": 4,
+   "en": "Stab"
+  },
+  {
+   "off": 1349211,
+   "len": 17,
+   "en": "Watch Corridor"
+  },
+  {
+   "off": 1349229,
+   "len": 70,
+   "en": "With only a knife to\r\nattack enemies, can you\r\nsurvive?"
+  },
+  {
+   "off": 1349311,
+   "len": 17,
+   "en": "Heated Battle"
+  },
+  {
+   "off": 1349329,
+   "len": 8,
+   "en": "Furnace"
+  },
+  {
+   "off": 1349338,
+   "len": 74,
+   "en": "Trapped in the furnace!\r\nThe only way out is to\r\nfight to the exit!"
+  },
+  {
+   "off": 1349424,
+   "len": 19,
+   "en": "The Way Out"
+  },
+  {
+   "off": 1349444,
+   "len": 26,
+   "en": "Old Irrigation Canal"
+  },
+  {
+   "off": 1349471,
+   "len": 64,
+   "en": "Smash the enemy blockade\r\nand get Ashley to the\r\nelevator!"
+  },
+  {
+   "off": 1349555,
+   "len": 26,
+   "en": "Old Irrigation Canal"
+  },
+  {
+   "off": 1349582,
+   "len": 83,
+   "en": "With no Liquid Nitrogen\r\nto help you, can you\r\nsurvive Verdugo?!"
+  },
+  {
+   "off": 1349677,
+   "len": 19,
+   "en": "The Strongest Agent"
+  },
+  {
+   "off": 1349697,
+   "len": 17,
+   "en": "Watch Corridor"
+  },
+  {
+   "off": 1349715,
+   "len": 74,
+   "en": "With a full arsenal, you\r\nhave everything needed to\r\ntake them all down!"
+  },
+  {
+   "off": 1349839,
+   "len": 14,
+   "en": "Bloodlust"
+  },
+  {
+   "off": 1349854,
+   "len": 8,
+   "en": "Village"
+  },
+  {
+   "off": 1349863,
+   "len": 64,
+   "en": "Nightmare begins! Leon\r\nenters the village.\r\nDefeat the Ganados!"
+  },
+  {
+   "off": 1349954,
+   "len": 78,
+   "en": "Captured and taken to a\r\nsafe spot, Leon meets\r\nLuis for the first time."
+  },
+  {
+   "off": 1350055,
+   "len": 9,
+   "en": "Waterfall"
+  },
+  {
+   "off": 1350065,
+   "len": 83,
+   "en": "Leon's body writhes in\r\npain as the Plaga parasite\r\nspreads inside him."
+  },
+  {
+   "off": 1350160,
+   "len": 19,
+   "en": "The Giant's Cage"
+  },
+  {
+   "off": 1350180,
+   "len": 4,
+   "en": "Mine"
+  },
+  {
+   "off": 1350185,
+   "len": 76,
+   "en": "Leon falls into a trap in\r\nthe mine as the fearsome\r\nEl Gigante closes in!"
+  },
+  {
+   "off": 1350273,
+   "len": 19,
+   "en": "Rescuing Ashley"
+  },
+  {
+   "off": 1350293,
+   "len": 6,
+   "en": "Church"
+  },
+  {
+   "off": 1350300,
+   "len": 77,
+   "en": "Leon slips into the\r\nchurch. Where could Ashley\r\nbe held...?"
+  },
+  {
+   "off": 1350389,
+   "len": 19,
+   "en": "The Cabin Siege"
+  },
+  {
+   "off": 1350409,
+   "len": 19,
+   "en": "Barricaded Cabin"
+  },
+  {
+   "off": 1350429,
+   "len": 59,
+   "en": "The villagers begin to\r\nsurround the cabin Leon\r\nis in."
+  },
+  {
+   "off": 1350500,
+   "len": 21,
+   "en": "To the Grand Castle"
+  },
+  {
+   "off": 1350522,
+   "len": 16,
+   "en": "Battlements"
+  },
+  {
+   "off": 1350539,
+   "len": 77,
+   "en": "Leon flees into the old\r\ncastle, but does an even\r\nworse fate await?"
+  },
+  {
+   "off": 1350628,
+   "len": 11,
+   "en": "Blind Fiend"
+  },
+  {
+   "off": 1350640,
+   "len": 21,
+   "en": "Audience Chamber"
+  },
+  {
+   "off": 1350662,
+   "len": 83,
+   "en": "As Leon searches for an\r\nescape route, the armored\r\nguardian Garrador appears!"
+  },
+  {
+   "off": 1350757,
+   "len": 21,
+   "en": "Twin Guardians"
+  },
+  {
+   "off": 1350779,
+   "len": 17,
+   "en": "Watch Corridor"
+  },
+  {
+   "off": 1350797,
+   "len": 69,
+   "en": "Standing between Leon and\r\nAshley are not one, but\r\ntwo Garradors."
+  },
+  {
+   "off": 1350878,
+   "len": 8,
+   "en": "Reunion"
+  },
+  {
+   "off": 1350887,
+   "len": 14,
+   "en": "Central Hall"
+  },
+  {
+   "off": 1350902,
+   "len": 64,
+   "en": "Leon rescues Ashley, only\r\nfor her to be recaptured\r\nby Ganados!"
+  },
+  {
+   "off": 1350978,
+   "len": 10,
+   "en": "Furnace"
+  },
+  {
+   "off": 1350989,
+   "len": 8,
+   "en": "Furnace"
+  },
+  {
+   "off": 1350998,
+   "len": 78,
+   "en": "A trap pits Leon against a\r\ntrue nightmare: two\r\nEl Gigantes!"
+  },
+  {
+   "off": 1351088,
+   "len": 21,
+   "en": "The Deadliest Killer"
+  },
+  {
+   "off": 1351110,
+   "len": 26,
+   "en": "Old Irrigation Canal"
+  }
+ ],
+ "3d_base.h2z": [
+  {
+   "off": 1071859,
+   "len": 49,
+   "en": "Defeat as many as you can\r\nwithin the time limit."
+  },
+  {
+   "off": 1071909,
+   "len": 74,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1071984,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1073621,
+   "len": 75,
+   "en": "Defeat as many as you can\r\nwithin the time limit.\r\nTry using a shotgun."
+  },
+  {
+   "off": 1073697,
+   "len": 74,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1073772,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1075443,
+   "len": 78,
+   "en": "Defeat as many as you can\r\nwithin the time limit.\r\nCan you get them all?"
+  },
+  {
+   "off": 1075522,
+   "len": 74,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1075597,
+   "len": 36,
+   "en": "All enemies have been\r\ndefeated."
+  },
+  {
+   "off": 1075634,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1077169,
+   "len": 76,
+   "en": "Defeat as many as you can\r\nwithin the time limit.\r\nWatch your back!"
+  },
+  {
+   "off": 1077246,
+   "len": 75,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1077322,
+   "len": 29,
+   "en": "The door is locked tight."
+  },
+  {
+   "off": 1077352,
+   "len": 43,
+   "en": "You can't leave the\r\nrendezvous point."
+  },
+  {
+   "off": 1078763,
+   "len": 71,
+   "en": "Defeat as many as you can\r\nwithin the time limit.\r\nTry using a rifle."
+  },
+  {
+   "off": 1078835,
+   "len": 74,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1080605,
+   "len": 75,
+   "en": "Defeat as many as you can\r\nwithin the time limit.\r\nWatch your ammo!"
+  },
+  {
+   "off": 1080681,
+   "len": 75,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1080757,
+   "len": 54,
+   "en": "Leon leaps onto the\r\nchandelier and swings\r\nacross!"
+  },
+  {
+   "off": 1080812,
+   "len": 20,
+   "en": "Leon climbed up."
+  },
+  {
+   "off": 1080833,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1082545,
+   "len": 41,
+   "en": "Get Ashley to the door\r\nbefore time's up."
+  },
+  {
+   "off": 1082587,
+   "len": 74,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1082662,
+   "len": 33,
+   "en": "You can't leave without\r\nAshley."
+  },
+  {
+   "off": 1082696,
+   "len": 43,
+   "en": "Leon reunites with Ashley\r\nat the exit."
+  },
+  {
+   "off": 1082740,
+   "len": 26,
+   "en": "Leon can't turn back."
+  },
+  {
+   "off": 1084861,
+   "len": 41,
+   "en": "Get Ashley to the door\r\nbefore time's up."
+  },
+  {
+   "off": 1084903,
+   "len": 75,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1084979,
+   "len": 33,
+   "en": "You can't leave without\r\nAshley."
+  },
+  {
+   "off": 1085013,
+   "len": 39,
+   "en": "You opened the door\r\nwith the Old Key."
+  },
+  {
+   "off": 1085053,
+   "len": 46,
+   "en": "Locked. I need a key\r\nto open it."
+  },
+  {
+   "off": 1085100,
+   "len": 43,
+   "en": "Leon reunites with Ashley\r\nat the exit."
+  },
+  {
+   "off": 1085144,
+   "len": 24,
+   "en": "Leon can't go back."
+  },
+  {
+   "off": 1086585,
+   "len": 70,
+   "en": "Defeat as many as you can\r\nwithin the time limit.\r\nBeware of Plagas!"
+  },
+  {
+   "off": 1086656,
+   "len": 74,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1086731,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1088281,
+   "len": 41,
+   "en": "Protect Ashley for a\r\nset period of time."
+  },
+  {
+   "off": 1088323,
+   "len": 69,
+   "en": "The attacks stopped.\r\nIn the end, I managed to\r\nkeep Ashley safe."
+  },
+  {
+   "off": 1088393,
+   "len": 84,
+   "en": "Holes are everywhere.\r\nLeon and Ashley must watch\r\nthe 1st & 2nd floors."
+  },
+  {
+   "off": 1088478,
+   "len": 76,
+   "en": "You cannot proceed if you\r\nsplit up or leave Ashley\r\nbehind."
+  },
+  {
+   "off": 1090413,
+   "len": 61,
+   "en": "Defeat your enemies\r\nwithin the time limit\r\nand head out."
+  },
+  {
+   "off": 1090475,
+   "len": 35,
+   "en": "You escaped the mine\r\nsafely."
+  },
+  {
+   "off": 1090511,
+   "len": 59,
+   "en": "With El Gigante defeated,\r\nthe fortress is now\r\naccessible."
+  },
+  {
+   "off": 1090571,
+   "len": 56,
+   "en": "It's locked. Something\r\nseems to be blocking\r\nthe way."
+  },
+  {
+   "off": 1090628,
+   "len": 47,
+   "en": "Leon climbs onto El\r\nGigante from behind."
+  },
+  {
+   "off": 1090676,
+   "len": 58,
+   "en": "Leon slashes the tentacle\r\ncoming from El Gigante's\r\nback!"
+  },
+  {
+   "off": 1092077,
+   "len": 56,
+   "en": "Take out as many as you\r\ncan in time. Watch out!"
+  },
+  {
+   "off": 1092134,
+   "len": 75,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1092210,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1093643,
+   "len": 71,
+   "en": "Defeat as many as you can\r\nwithin the time limit.\r\nUse the oil drums."
+  },
+  {
+   "off": 1093715,
+   "len": 74,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1093790,
+   "len": 44,
+   "en": "You can't leave the\r\nrendezvous point."
+  },
+  {
+   "off": 1093835,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1095387,
+   "len": 71,
+   "en": "Defeat as many as you can\r\nbefore time's up. Can\r\nyou get them all?"
+  },
+  {
+   "off": 1095459,
+   "len": 58,
+   "en": "We're done here.\r\nMoving on to the\r\nnext mission."
+  },
+  {
+   "off": 1095518,
+   "len": 36,
+   "en": "All enemies have been\r\ndefeated."
+  },
+  {
+   "off": 1095555,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1098051,
+   "len": 75,
+   "en": "Find Ashley within the\r\ntime limit and head to\r\nthe horse statue."
+  },
+  {
+   "off": 1098127,
+   "len": 58,
+   "en": "We're done here.\r\nMoving on to the\r\nnext mission."
+  },
+  {
+   "off": 1098186,
+   "len": 37,
+   "en": "Leon can't proceed\r\nwithout Ashley."
+  },
+  {
+   "off": 1098224,
+   "len": 53,
+   "en": "Leon can't continue\r\nwithout rescuing\r\nAshley first."
+  },
+  {
+   "off": 1098278,
+   "len": 39,
+   "en": "You opened the door\r\nwith the Old Key."
+  },
+  {
+   "off": 1098318,
+   "len": 63,
+   "en": "It's locked.\r\nLooks like you'll need\r\na key for it."
+  },
+  {
+   "off": 1098382,
+   "len": 65,
+   "en": "Leon reaches the horse\r\nstatue after meeting up\r\nwith Ashley."
+  },
+  {
+   "off": 1098448,
+   "len": 56,
+   "en": "Leon regrouped with\r\nAshley. Head to the\r\nexit now."
+  },
+  {
+   "off": 1098505,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1099991,
+   "len": 71,
+   "en": "Defeat as many as you can\r\nwithin the time limit.\r\nDon't hit Ashley!!"
+  },
+  {
+   "off": 1100063,
+   "len": 74,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1100138,
+   "len": 44,
+   "en": "You can't leave the\r\nrendezvous point."
+  },
+  {
+   "off": 1100183,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1101519,
+   "len": 62,
+   "en": "Take down as many as you\r\ncan before time's up.\r\nUse backup!!"
+  },
+  {
+   "off": 1101582,
+   "len": 58,
+   "en": "We're done here.\r\nMoving on to the\r\nnext mission."
+  },
+  {
+   "off": 1101641,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1103503,
+   "len": 66,
+   "en": "Find Ashley within the\r\ntime limit and head\r\nfor the exit."
+  },
+  {
+   "off": 1103570,
+   "len": 74,
+   "en": "A chopper's roar echoes\r\nabove. Reinforcements\r\nhave arrived."
+  },
+  {
+   "off": 1103645,
+   "len": 37,
+   "en": "Leon can't proceed\r\nwithout Ashley."
+  },
+  {
+   "off": 1103683,
+   "len": 60,
+   "en": "You'll need the Castle\r\nGate Key to rescue\r\nAshley."
+  },
+  {
+   "off": 1103744,
+   "len": 47,
+   "en": "Leon meets up with\r\nAshley at the exit."
+  },
+  {
+   "off": 1103792,
+   "len": 24,
+   "en": "Leon can't go back."
+  },
+  {
+   "off": 1105151,
+   "len": 69,
+   "en": "Defeat as many as you can\r\nwithin the time limit.\r\nUse your grenades."
+  },
+  {
+   "off": 1105221,
+   "len": 58,
+   "en": "We're done here.\r\nMoving on to the\r\nnext mission."
+  },
+  {
+   "off": 1105280,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1106557,
+   "len": 66,
+   "en": "Defeat as many as you can\r\nbefore time's up.\r\nDon't get boxed in!"
+  },
+  {
+   "off": 1106624,
+   "len": 58,
+   "en": "We're done here.\r\nMoving on to the\r\nnext mission."
+  },
+  {
+   "off": 1106683,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1110297,
+   "len": 71,
+   "en": "Defeat as many as you can\r\nwithin the time limit.\r\nWatch the furnace!"
+  },
+  {
+   "off": 1110369,
+   "len": 58,
+   "en": "We're done here.\r\nMoving on to the\r\nnext mission."
+  },
+  {
+   "off": 1110428,
+   "len": 62,
+   "en": "As soon as the attack\r\nends, two El Gigantes\r\nappear!"
+  },
+  {
+   "off": 1110491,
+   "len": 47,
+   "en": "Leon climbs onto El\r\nGigante from behind."
+  },
+  {
+   "off": 1110539,
+   "len": 58,
+   "en": "Leon slashes the tentacle\r\ncoming from El Gigante's\r\nback!"
+  },
+  {
+   "off": 1110598,
+   "len": 66,
+   "en": "The pit under El Gigante\r\nopens, swallowing it in\r\nmolten iron."
+  },
+  {
+   "off": 1110665,
+   "len": 50,
+   "en": "The furnace hatch closed\r\nautomatically."
+  },
+  {
+   "off": 1110716,
+   "len": 50,
+   "en": "The furnace hatch closed\r\nautomatically."
+  },
+  {
+   "off": 1110767,
+   "len": 76,
+   "en": "If you time it right, you\r\ncan drop El Gigante\r\nthrough that hatch."
+  },
+  {
+   "off": 1110844,
+   "len": 57,
+   "en": "Leon pulls the lever.\r\nThe furnace hatch opens!"
+  },
+  {
+   "off": 1110902,
+   "len": 56,
+   "en": "The safety lock keeps the\r\nlever from moving."
+  },
+  {
+   "off": 1110959,
+   "len": 60,
+   "en": "Looks like a lever to\r\nopen the furnace\r\nhatch."
+  },
+  {
+   "off": 1111020,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1113379,
+   "len": 62,
+   "en": "Find Ashley within the\r\ntime limit and take\r\nthe elevator."
+  },
+  {
+   "off": 1113442,
+   "len": 35,
+   "en": "The canal rescue was\r\na success."
+  },
+  {
+   "off": 1113478,
+   "len": 18,
+   "en": "Elevator arrived."
+  },
+  {
+   "off": 1113497,
+   "len": 39,
+   "en": "You opened the door\r\nwith the Old Key."
+  },
+  {
+   "off": 1113537,
+   "len": 63,
+   "en": "It's locked. Looks like\r\nI need a key to open it."
+  },
+  {
+   "off": 1113601,
+   "len": 23,
+   "en": "The elevator is on."
+  },
+  {
+   "off": 1113625,
+   "len": 37,
+   "en": "Leon can't proceed\r\nwithout Ashley."
+  },
+  {
+   "off": 1113663,
+   "len": 68,
+   "en": "Power is off.\r\nThere must be a switch\r\nsomewhere."
+  },
+  {
+   "off": 1113732,
+   "len": 50,
+   "en": "Leon regrouped with\r\nAshley and reached\r\nthe lift."
+  },
+  {
+   "off": 1113783,
+   "len": 22,
+   "en": "Leon can't turn back."
+  },
+  {
+   "off": 1116389,
+   "len": 66,
+   "en": "Defeat as many as you can\r\nwithin the time limit,\r\nthen go down."
+  },
+  {
+   "off": 1116456,
+   "len": 35,
+   "en": "The canal rescue was\r\na success."
+  },
+  {
+   "off": 1116492,
+   "len": 53,
+   "en": "It's locked. It was open\r\njust a minute ago..."
+  },
+  {
+   "off": 1116546,
+   "len": 59,
+   "en": "Verdugo must be defeated\r\nbefore the elevator\r\narrives."
+  },
+  {
+   "off": 1116606,
+   "len": 18,
+   "en": "Elevator arrived."
+  },
+  {
+   "off": 1116625,
+   "len": 22,
+   "en": "The door unlocked."
+  },
+  {
+   "off": 1116648,
+   "len": 24,
+   "en": "Leon boards the lift."
+  },
+  {
+   "off": 1116673,
+   "len": 32,
+   "en": "The elevator isn't here\r\nyet..."
+  },
+  {
+   "off": 1116706,
+   "len": 44,
+   "en": "You used the power\r\ncontrol unit."
+  },
+  {
+   "off": 1116751,
+   "len": 50,
+   "en": "As the elevator starts\r\nmoving, Verdugo falls."
+  },
+  {
+   "off": 1116802,
+   "len": 35,
+   "en": "No good, it still won't\r\nopen."
+  },
+  {
+   "off": 1116838,
+   "len": 19,
+   "en": "The door locked."
+  },
+  {
+   "off": 1116858,
+   "len": 74,
+   "en": "Area temporarily sealed\r\nwhile elevator power\r\nis restored."
+  },
+  {
+   "off": 1116933,
+   "len": 61,
+   "en": "It will take some time\r\nfor these doors to\r\nopen again."
+  },
+  {
+   "off": 1118389,
+   "len": 49,
+   "en": "Defeat as many as you can\r\nwithin the time limit."
+  },
+  {
+   "off": 1118439,
+   "len": 59,
+   "en": "Leon leaves the area\r\nonce the mission is\r\ncomplete."
+  },
+  {
+   "off": 1118499,
+   "len": 37,
+   "en": "This door is locked\r\nshut tight."
+  },
+  {
+   "off": 1119181,
+   "len": 75,
+   "en": "Shoot as many blue\r\nmedallions as you can\r\nwithin the time limit!"
+  },
+  {
+   "off": 1119257,
+   "len": 73,
+   "en": "The farther away you\r\nshoot a blue medallion,\r\nthe higher the score."
+  },
+  {
+   "off": 1126157,
+   "len": 17,
+   "en": "I won't forget."
+  },
+  {
+   "off": 1126175,
+   "len": 72,
+   "en": "It was the year those\r\ngrisly murders occurred\r\nin the Arklay Mountains."
+  },
+  {
+   "off": 1126248,
+   "len": 59,
+   "en": "Soon after, the news\r\nblamed it on the\r\nUmbrella Corp."
+  },
+  {
+   "off": 1126308,
+   "len": 61,
+   "en": "Then the virus spread to\r\nthe nearby Raccoon City..."
+  },
+  {
+   "off": 1126370,
+   "len": 73,
+   "en": "As people turned into\r\nzombies, the whole city\r\nbecame a living hell."
+  },
+  {
+   "off": 1126444,
+   "len": 75,
+   "en": "With the case going public,\r\nthe U.S. President had no\r\nother choice..."
+  },
+  {
+   "off": 1126520,
+   "len": 65,
+   "en": "...and ordered a contingency\r\nplan: sterilize Raccoon\r\nCity."
+  },
+  {
+   "off": 1126586,
+   "len": 79,
+   "en": "The government then\r\nordered an indefinite\r\nsuspension of Umbrella's\r\nbusiness."
+  },
+  {
+   "off": 1126666,
+   "len": 82,
+   "en": "Its stock crashed, and\r\nbefore long, Umbrella\r\nwas finished."
+  },
+  {
+   "off": 1126749,
+   "len": 56,
+   "en": "Six years have passed\r\nsince that horrendous\r\nincident."
+  },
+  {
+   "off": 1126806,
+   "len": 82,
+   "en": "I received special training\r\nfrom a secret agency\r\nunder the President."
+  },
+  {
+   "off": 1126889,
+   "len": 62,
+   "en": "I was set to take on the\r\ntask of protecting his\r\nfamily."
+  },
+  {
+   "off": 1126952,
+   "len": 62,
+   "en": "Right before I took my\r\npost, the President's\r\ndaughter..."
+  },
+  {
+   "off": 1127015,
+   "len": 73,
+   "en": "...was abducted, which\r\nbrought me to this rural\r\npart of Europe."
+  },
+  {
+   "off": 1127089,
+   "len": 78,
+   "en": "We have reliable intel\r\nof a sighting of a girl\r\nmatching her description."
+  },
+  {
+   "off": 1127168,
+   "len": 70,
+   "en": "Apparently, an\r\nunidentified group has\r\ntaken her."
+  },
+  {
+   "off": 1127239,
+   "len": 70,
+   "en": "Who'd have thought my\r\nfirst job would be a\r\nrescue mission..."
+  },
+  {
+   "off": 1127310,
+   "len": 48,
+   "en": "Leon enters the remote\r\nvillage with local cops."
+  },
+  {
+   "off": 1127359,
+   "len": 76,
+   "en": "According to reports, a\r\ndangerous new type of\r\nzombie was spotted."
+  },
+  {
+   "off": 1127436,
+   "len": 24,
+   "en": "Who are these people?"
+  },
+  {
+   "off": 1127461,
+   "len": 57,
+   "en": "With a loud roar, a man\r\nwith a chainsaw appears."
+  },
+  {
+   "off": 1127519,
+   "len": 27,
+   "en": "Great. A chainsaw."
+  },
+  {
+   "off": 1127547,
+   "len": 69,
+   "en": "Unlike the others, the\r\nguy with a bag on his\r\nhead looks tough..."
+  },
+  {
+   "off": 1127617,
+   "len": 52,
+   "en": "A regular handgun won't\r\nbe enough to drop him."
+  },
+  {
+   "off": 1127670,
+   "len": 53,
+   "en": "I need something with a\r\nlittle more firepower."
+  },
+  {
+   "off": 1127724,
+   "len": 60,
+   "en": "Huh, won't open. It was\r\nopen just a moment ago."
+  },
+  {
+   "off": 1127785,
+   "len": 46,
+   "en": "Locked. I need a key\r\nto open it."
+  },
+  {
+   "off": 1127832,
+   "len": 46,
+   "en": "Locked. I need a key\r\nto open it."
+  },
+  {
+   "off": 1127879,
+   "len": 46,
+   "en": "Locked. I need a key\r\nto open it."
+  },
+  {
+   "off": 1127926,
+   "len": 46,
+   "en": "Locked. I need a key\r\nto open it."
+  },
+  {
+   "off": 1127973,
+   "len": 46,
+   "en": "Locked. I need a key\r\nto open it."
+  },
+  {
+   "off": 1128020,
+   "len": 36,
+   "en": "It's a basic operations\r\nmanual."
+  },
+  {
+   "off": 1128057,
+   "len": 43,
+   "en": "Check your status by\r\npressing Button 3."
+  },
+  {
+   "off": 1128101,
+   "len": 43,
+   "en": "Then choose \"File\" to\r\nread the manual."
+  },
+  {
+   "off": 1128145,
+   "len": 61,
+   "en": "You can change controls in\r\nthe Controls menu under\r\nOptions."
+  },
+  {
+   "off": 1128207,
+   "len": 40,
+   "en": "Open Options menu with\r\nthe Home button."
+  },
+  {
+   "off": 1128248,
+   "len": 37,
+   "en": "It's a special operations\r\nmanual."
+  },
+  {
+   "off": 1128286,
+   "len": 49,
+   "en": "A secret photo of Leon,\r\nand a letter."
+  },
+  {
+   "off": 1128336,
+   "len": 69,
+   "en": "You can read these files\r\non the \"Files\" screen in\r\nthe Status menu."
+  },
+  {
+   "off": 1128406,
+   "len": 63,
+   "en": "You can equip weapons on\r\nthe Weapons screen in\r\nStatus menu."
+  },
+  {
+   "off": 1128470,
+   "len": 80,
+   "en": "In the heat of battle, a\r\nchurch bell rings, and all\r\nthe villagers stop."
+  },
+  {
+   "off": 1128551,
+   "len": 64,
+   "en": "At the sound of the bell,\r\nthey calm down and stop\r\nattacking."
+  },
+  {
+   "off": 1128616,
+   "len": 71,
+   "en": "As if guided by someone,\r\nthey file inside a nearby\r\nhouse."
+  },
+  {
+   "off": 1128688,
+   "len": 36,
+   "en": "Where's everyone going?\r\nBingo?"
+  },
+  {
+   "off": 1128725,
+   "len": 71,
+   "en": "They all looked insane.\r\nIt's like I was trapped\r\nin a bad dream..."
+  },
+  {
+   "off": 1128797,
+   "len": 59,
+   "en": "The villagers vanish,\r\nleaving Leon alone in\r\nthe village."
+  },
+  {
+   "off": 1133813,
+   "len": 75,
+   "en": "Inside an abandoned house,\r\na tied-up man appears to\r\nneed help."
+  },
+  {
+   "off": 1133889,
+   "len": 53,
+   "en": "Chief Bitores Mendez\r\ncaptures and binds\r\nLeon."
+  },
+  {
+   "off": 1133943,
+   "len": 67,
+   "en": "Leon and the man are moved\r\nto a high-security\r\nvalley."
+  },
+  {
+   "off": 1134015,
+   "len": 74,
+   "en": "American, si? What brings\r\na guy like you to this\r\npart of the world?"
+  },
+  {
+   "off": 1134090,
+   "len": 17,
+   "en": "My name is Leon."
+  },
+  {
+   "off": 1134108,
+   "len": 54,
+   "en": "Leon tries to pull the\r\nphoto from his back\r\npocket."
+  },
+  {
+   "off": 1134163,
+   "len": 41,
+   "en": "I'm looking for this girl.\r\nSeen her?"
+  },
+  {
+   "off": 1134205,
+   "len": 53,
+   "en": "Let me guess... she's the\r\nPresident's daughter?"
+  },
+  {
+   "off": 1134259,
+   "len": 78,
+   "en": "The man overheard talk\r\noutside: the girl is\r\nsupposedly at the church."
+  },
+  {
+   "off": 1134338,
+   "len": 72,
+   "en": "Me llamo Luis Sera.\r\nI used to be a cop in\r\nMadrid, but now I'm..."
+  },
+  {
+   "off": 1134411,
+   "len": 75,
+   "en": "...just a good-for-nothing\r\nguy who's quite popular\r\nwith the ladies."
+  },
+  {
+   "off": 1134487,
+   "len": 18,
+   "en": "Why'd you quit?"
+  },
+  {
+   "off": 1134506,
+   "len": 73,
+   "en": "Hmph, the police. You put\r\nyour life on the line and\r\nnobody cares."
+  },
+  {
+   "off": 1134580,
+   "len": 60,
+   "en": "I used to be a cop too.\r\nOnly for one day,\r\nthough."
+  },
+  {
+   "off": 1134641,
+   "len": 32,
+   "en": "And here I thought\r\nI was bad."
+  },
+  {
+   "off": 1134674,
+   "len": 69,
+   "en": "Somehow I got caught up in\r\nthe Raccoon City\r\nincident..."
+  },
+  {
+   "off": 1134744,
+   "len": 35,
+   "en": "The viral outbreak\r\nincident."
+  },
+  {
+   "off": 1134780,
+   "len": 68,
+   "en": "Think I saw a sample of\r\nthat virus at the\r\ndepartment lab."
+  },
+  {
+   "off": 1134849,
+   "len": 79,
+   "en": "As Luis speaks, Ganados\r\narmed with axes close in\r\non the two men."
+  },
+  {
+   "off": 1134929,
+   "len": 10,
+   "en": "...Now!"
+  },
+  {
+   "off": 1134940,
+   "len": 84,
+   "en": "Leon uses the Ganado's\r\naxe to his advantage to\r\nslice the chains on his\r\nhands!"
+  },
+  {
+   "off": 1135025,
+   "len": 67,
+   "en": "Free from his chains,\r\nLeon takes care of the\r\nattacking Ganados."
+  },
+  {
+   "off": 1135093,
+   "len": 39,
+   "en": "However, Luis had already\r\nvanished."
+  },
+  {
+   "off": 1135133,
+   "len": 29,
+   "en": "The door cannot be opened."
+  },
+  {
+   "off": 1135163,
+   "len": 59,
+   "en": "Looks like something fits\r\nin this hexagonal slot..."
+  },
+  {
+   "off": 1135223,
+   "len": 46,
+   "en": "You opened the door with\r\nthe Hexagon Emblem."
+  },
+  {
+   "off": 1135270,
+   "len": 36,
+   "en": "The dirty paper has\r\nsome writing."
+  },
+  {
+   "off": 1135307,
+   "len": 33,
+   "en": "Leon escapes the valley\r\nsafely."
+  },
+  {
+   "off": 1135341,
+   "len": 22,
+   "en": "Leon can't turn back."
+  },
+  {
+   "off": 1139195,
+   "len": 64,
+   "en": "Exhausted from battle,\r\nLeon rests inside a\r\nsmall cabin."
+  },
+  {
+   "off": 1139260,
+   "len": 39,
+   "en": "There, he has a\r\nterrifying nightmare."
+  },
+  {
+   "off": 1139300,
+   "len": 38,
+   "en": "In his dream, he is in\r\nagony."
+  },
+  {
+   "off": 1139339,
+   "len": 74,
+   "en": "Something inside Leon\r\nreacts violently, and he\r\ncannot resist it."
+  },
+  {
+   "off": 1139414,
+   "len": 87,
+   "en": "Leon's veins begin to\r\nswell. Is he turning into\r\nsomething inhuman??"
+  },
+  {
+   "off": 1139502,
+   "len": 40,
+   "en": "At the climax of the\r\ndream, Leon wakes."
+  },
+  {
+   "off": 1139543,
+   "len": 12,
+   "en": "A dream...?"
+  },
+  {
+   "off": 1139556,
+   "len": 66,
+   "en": "Leon wakes and notices a\r\nmemo left on the table by\r\nsomeone;"
+  },
+  {
+   "off": 1139623,
+   "len": 52,
+   "en": "\"There is a key item\r\nhidden by the falls.\""
+  },
+  {
+   "off": 1139676,
+   "len": 78,
+   "en": "\"If you can reach it, you\r\nshould be able to get\r\nAshley out of the church.\""
+  },
+  {
+   "off": 1139755,
+   "len": 74,
+   "en": "Be warned, the road to\r\nthe church is guarded by\r\nan \"El Gigante.\""
+  },
+  {
+   "off": 1139830,
+   "len": 83,
+   "en": "\"As for what's happening\r\nto your body... If I\r\ncould help you, I would.\""
+  },
+  {
+   "off": 1139914,
+   "len": 46,
+   "en": "\"Sadly, it is beyond my\r\npower.\""
+  },
+  {
+   "off": 1139961,
+   "len": 36,
+   "en": "What's in this town\r\nisn't human..."
+  },
+  {
+   "off": 1139998,
+   "len": 20,
+   "en": "Leon knows it now."
+  },
+  {
+   "off": 1140019,
+   "len": 71,
+   "en": "Yet even knowing that,\r\nLeon can scarcely believe\r\nhis eyes."
+  },
+  {
+   "off": 1140091,
+   "len": 57,
+   "en": "Blocking Leon's path is\r\na lone Ganado."
+  },
+  {
+   "off": 1140149,
+   "len": 82,
+   "en": "Its head is grotesque and\r\nbizarre, and it starts\r\ncharging straight at Leon."
+  },
+  {
+   "off": 1140232,
+   "len": 71,
+   "en": "Using a rope leading down\r\nthe waterfall, Leon\r\ndescends slowly."
+  },
+  {
+   "off": 1140304,
+   "len": 80,
+   "en": "After the tough climb,\r\nLeon finds the key on the\r\nother side of the falls."
+  },
+  {
+   "off": 1140385,
+   "len": 48,
+   "en": "Of all places, they hid a\r\nkey out here?"
+  },
+  {
+   "off": 1140434,
+   "len": 64,
+   "en": "This letter... It's so\r\ndetailed... Who the hell\r\nwrote it?"
+  },
+  {
+   "off": 1140499,
+   "len": 54,
+   "en": "A letter with sketches and\r\nneat handwriting."
+  },
+  {
+   "off": 1140554,
+   "len": 38,
+   "en": "Is this... a warning to\r\nvillagers...?"
+  },
+  {
+   "off": 1140593,
+   "len": 37,
+   "en": "Leon isn't looking at\r\nthe waterfall."
+  },
+  {
+   "off": 1143775,
+   "len": 69,
+   "en": "Leon grabs the key and\r\nheads to the church in\r\nthe dead of night."
+  },
+  {
+   "off": 1143845,
+   "len": 53,
+   "en": "Along the way, however,\r\nLeon enters a mine."
+  },
+  {
+   "off": 1143899,
+   "len": 75,
+   "en": "Inside, the mine looks like\r\nan arena, and there he\r\nfaces a giant."
+  },
+  {
+   "off": 1143975,
+   "len": 70,
+   "en": "That's El Gigante? I don't\r\nthink I can beat him with\r\njust this..."
+  },
+  {
+   "off": 1144046,
+   "len": 72,
+   "en": "Once you defeat El\r\nGigante, the gate opens\r\nand you can proceed."
+  },
+  {
+   "off": 1144119,
+   "len": 32,
+   "en": "If I don't reach the\r\nchurch...!"
+  },
+  {
+   "off": 1144152,
+   "len": 46,
+   "en": "Leon climbs onto El\r\nGigante from behind."
+  },
+  {
+   "off": 1144199,
+   "len": 58,
+   "en": "Leon slashes the tentacle\r\ncoming from El Gigante's\r\nback!"
+  },
+  {
+   "off": 1144258,
+   "len": 44,
+   "en": "That tentacle... Is that\r\nits weak point?"
+  },
+  {
+   "off": 1150783,
+   "len": 36,
+   "en": "A manual on how to\r\ncommand Ashley."
+  },
+  {
+   "off": 1150820,
+   "len": 74,
+   "en": "Leon and Ashley finally\r\nreach the exit after a\r\nlong struggle."
+  },
+  {
+   "off": 1150895,
+   "len": 27,
+   "en": "You have to get Ashley."
+  },
+  {
+   "off": 1150923,
+   "len": 45,
+   "en": "You can't leave without\r\nfinding Ashley."
+  },
+  {
+   "off": 1150969,
+   "len": 46,
+   "en": "You opened the door with\r\nthe Hexagon Emblem."
+  },
+  {
+   "off": 1151016,
+   "len": 46,
+   "en": "Locked. I need a key\r\nto open it."
+  },
+  {
+   "off": 1151063,
+   "len": 45,
+   "en": "Ashley must be around\r\nhere somewhere..."
+  },
+  {
+   "off": 1151109,
+   "len": 54,
+   "en": "Leon leaps onto the\r\nchandelier and swings\r\nacross!"
+  },
+  {
+   "off": 1151164,
+   "len": 22,
+   "en": "Leon sets the ladder."
+  },
+  {
+   "off": 1151187,
+   "len": 33,
+   "en": "Leon finally reaches\r\nthe church."
+  },
+  {
+   "off": 1151221,
+   "len": 76,
+   "en": "Inside it is quiet, even\r\nwith a storm raging\r\noutside."
+  },
+  {
+   "off": 1151298,
+   "len": 26,
+   "en": "Where could Ashley be...?"
+  },
+  {
+   "off": 1151325,
+   "len": 23,
+   "en": "Leon begins his search."
+  },
+  {
+   "off": 1151349,
+   "len": 80,
+   "en": "As Leon and Ashley leave\r\nthe church, Saddler\r\nappears before them."
+  },
+  {
+   "off": 1151430,
+   "len": 26,
+   "en": "I'll be taking the girl."
+  },
+  {
+   "off": 1151457,
+   "len": 14,
+   "en": "Who are you?"
+  },
+  {
+   "off": 1151472,
+   "len": 86,
+   "en": "If you must know, my name\r\nis Osmund Saddler, master\r\nof this fine community."
+  },
+  {
+   "off": 1151559,
+   "len": 17,
+   "en": "What do you want?"
+  },
+  {
+   "off": 1151577,
+   "len": 68,
+   "en": "To demonstrate our\r\nawesome power to the\r\nwhole world, of course."
+  },
+  {
+   "off": 1151646,
+   "len": 72,
+   "en": "We kidnapped the girl to\r\ngrant her our power and\r\nsend her back."
+  },
+  {
+   "off": 1151719,
+   "len": 55,
+   "en": "Leon... I think they\r\ninjected something into\r\nmy neck."
+  },
+  {
+   "off": 1151775,
+   "len": 23,
+   "en": "What'd you do to her!?"
+  },
+  {
+   "off": 1151799,
+   "len": 80,
+   "en": "We merely planted a\r\n\"little gift\" for when she\r\nis reunited with her\r\nfather."
+  },
+  {
+   "off": 1151880,
+   "len": 74,
+   "en": "Before that, I thought I'd\r\nask the U.S. President for\r\nsome donations."
+  },
+  {
+   "off": 1151955,
+   "len": 55,
+   "en": "Faith in money won't get\r\nyou anywhere, Saddler."
+  },
+  {
+   "off": 1152011,
+   "len": 68,
+   "en": "I believe I forgot to tell\r\nyou we gave you the very\r\nsame gift."
+  },
+  {
+   "off": 1152080,
+   "len": 30,
+   "en": "When I was out cold..."
+  },
+  {
+   "off": 1152111,
+   "len": 71,
+   "en": "Hope you enjoy our little\r\ngift. Once those eggs\r\nhatch..."
+  },
+  {
+   "off": 1152183,
+   "len": 75,
+   "en": "...you'll be my puppets.\r\nBest way to spread the\r\nfaith, wouldn't you say?"
+  },
+  {
+   "off": 1152259,
+   "len": 53,
+   "en": "Sounds more like an alien\r\ninvasion if you ask me."
+  },
+  {
+   "off": 1152313,
+   "len": 72,
+   "en": "At Saddler's signal, a\r\ngroup of enemies charges\r\ntoward Leon!"
+  },
+  {
+   "off": 1152386,
+   "len": 69,
+   "en": "Leon and Ashley dodge the\r\nattacks and dive out a\r\nwindow!"
+  },
+  {
+   "off": 1152456,
+   "len": 16,
+   "en": "Are you okay?"
+  },
+  {
+   "off": 1152473,
+   "len": 34,
+   "en": "Leon, what'll happen\r\nto us!?"
+  },
+  {
+   "off": 1152508,
+   "len": 72,
+   "en": "Don't worry. We got into\r\nthis mess; we'll find a\r\nway out of it."
+  },
+  {
+   "off": 1152581,
+   "len": 65,
+   "en": "After rescuing Ashley,\r\nLeon runs into a new\r\nproblem..."
+  },
+  {
+   "off": 1152647,
+   "len": 83,
+   "en": "Ahead of Leon and Ashley,\r\na short silhouette appears\r\nand quickly vanishes."
+  },
+  {
+   "off": 1152739,
+   "len": 73,
+   "en": "Leon finds a girl. Ashley\r\nhuddles in the corner of\r\nthe room, terrified."
+  },
+  {
+   "off": 1152813,
+   "len": 11,
+   "en": "Stay back!"
+  },
+  {
+   "off": 1152825,
+   "len": 24,
+   "en": "Hey! Calm down Ashley..."
+  },
+  {
+   "off": 1152850,
+   "len": 71,
+   "en": "It's okay. My name is\r\nLeon. I'm under orders\r\nto rescue you."
+  },
+  {
+   "off": 1152922,
+   "len": 69,
+   "en": "Hearing Leon, Ashley calms\r\ndown, her face showing\r\nrelief."
+  },
+  {
+   "off": 1152992,
+   "len": 10,
+   "en": "M-My dad?"
+  },
+  {
+   "off": 1153003,
+   "len": 39,
+   "en": "Right, and I need to get\r\nyou out."
+  },
+  {
+   "off": 1153043,
+   "len": 31,
+   "en": "Leon and Ashley go\r\nupstairs."
+  },
+  {
+   "off": 1157263,
+   "len": 88,
+   "en": "Holes are everywhere...\r\nAshley and Leon must be\r\ncareful on the 1st & 2nd\r\nfloors."
+  },
+  {
+   "off": 1157352,
+   "len": 66,
+   "en": "You cannot proceed if you\r\nsplit up or leave Ashley\r\nbehind."
+  },
+  {
+   "off": 1157419,
+   "len": 45,
+   "en": "Pages from an old\r\nmagazine lie on the floor."
+  },
+  {
+   "off": 1157465,
+   "len": 57,
+   "en": "Leon and Ashley try to\r\ncross the suspension\r\nbridge."
+  },
+  {
+   "off": 1157523,
+   "len": 79,
+   "en": "However, the rescue\r\nchopper is shot down, and\r\nan ambush closes in."
+  },
+  {
+   "off": 1157603,
+   "len": 24,
+   "en": "What do we do, Leon?"
+  },
+  {
+   "off": 1157628,
+   "len": 55,
+   "en": "Hate to say it, we're\r\nsandwiched. In that\r\ncabin!"
+  },
+  {
+   "off": 1157684,
+   "len": 69,
+   "en": "The two slip into the\r\ncabin. Leon shuts the door\r\nand bars it tight."
+  },
+  {
+   "off": 1157754,
+   "len": 44,
+   "en": "When they turn around,\r\nLuis is in the room."
+  },
+  {
+   "off": 1157799,
+   "len": 24,
+   "en": "We meet again."
+  },
+  {
+   "off": 1157824,
+   "len": 65,
+   "en": "Ashley steps behind Leon\r\nto hide her unease."
+  },
+  {
+   "off": 1157890,
+   "len": 60,
+   "en": "I see the President\r\nequipped his daughter\r\nwith ballistics."
+  },
+  {
+   "off": 1157951,
+   "len": 88,
+   "en": "How rude! I don't think\r\nmy figure has anything to\r\ndo with this. Who are you?"
+  },
+  {
+   "off": 1158040,
+   "len": 63,
+   "en": "Speaking of rude. Maybe\r\nyou'd introduce\r\nyourself first?"
+  },
+  {
+   "off": 1158104,
+   "len": 50,
+   "en": "I'm Ashley Graham,\r\nthe President's daughter."
+  },
+  {
+   "off": 1158155,
+   "len": 24,
+   "en": "Is she... you know?"
+  },
+  {
+   "off": 1158180,
+   "len": 33,
+   "en": "Don't worry.\r\nShe's fine."
+  },
+  {
+   "off": 1158214,
+   "len": 48,
+   "en": "Ashley looks at Leon with\r\na puzzled expression."
+  },
+  {
+   "off": 1158263,
+   "len": 78,
+   "en": "Relax, supposedly there's\r\nsome obvious symptom\r\nbefore you turn..."
+  },
+  {
+   "off": 1158342,
+   "len": 5,
+   "en": "Look!"
+  },
+  {
+   "off": 1158348,
+   "len": 61,
+   "en": "Ashley points out the\r\nwindow. Ganados are\r\nsurrounding us."
+  },
+  {
+   "off": 1158410,
+   "len": 21,
+   "en": "Upstairs, Ashley!"
+  },
+  {
+   "off": 1158432,
+   "len": 76,
+   "en": "Leon and Luis hold off\r\nthe Ganado assault,\r\nforcing them to retreat."
+  },
+  {
+   "off": 1158509,
+   "len": 47,
+   "en": "Looks like they're pulling\r\nback. What now?"
+  },
+  {
+   "off": 1158557,
+   "len": 84,
+   "en": "The bridge I crossed is\r\ngone. Guess we have no\r\nchoice but to push ahead."
+  },
+  {
+   "off": 1158642,
+   "len": 77,
+   "en": "I forgot something. You\r\nguys go on ahead. I'll\r\ncatch up with you later."
+  },
+  {
+   "off": 1158720,
+   "len": 61,
+   "en": "Luis heads back into the\r\ncabin, leaving you two to\r\nmove on."
+  },
+  {
+   "off": 1158782,
+   "len": 63,
+   "en": "Luis... who is this guy?\r\nAnd he said he forgot\r\nsomething...?"
+  },
+  {
+   "off": 1158846,
+   "len": 72,
+   "en": "No choice. I've got to\r\nfind another route and\r\nget Ashley out of here."
+  },
+  {
+   "off": 1158919,
+   "len": 64,
+   "en": "After Luis leaves, Leon\r\nand Ashley stand outside\r\nthe cabin."
+  },
+  {
+   "off": 1164057,
+   "len": 76,
+   "en": "Up top, men in red robes\r\nand strange masks.\r\nTheir leaders?"
+  },
+  {
+   "off": 1164134,
+   "len": 75,
+   "en": "At the leaders' command,\r\nthe others launch flaming\r\nrocks via catapults!"
+  },
+  {
+   "off": 1164210,
+   "len": 26,
+   "en": "Leon can't turn back."
+  },
+  {
+   "off": 1164237,
+   "len": 37,
+   "en": "The castle gate is\r\nlocked."
+  },
+  {
+   "off": 1164275,
+   "len": 60,
+   "en": "With Ashley's help, Leon\r\nmanages to fire the\r\ncannon."
+  },
+  {
+   "off": 1164336,
+   "len": 53,
+   "en": "This... looks like a\r\nrifle instruction manual."
+  },
+  {
+   "off": 1164390,
+   "len": 64,
+   "en": "Despite Leon's fire,\r\nthe Ganados advance\r\nfearlessly."
+  },
+  {
+   "off": 1164455,
+   "len": 86,
+   "en": "Giving up the fight, Leon\r\nand Ashley flee into an\r\nold castle and raise the\r\nbridge."
+  },
+  {
+   "off": 1164542,
+   "len": 37,
+   "en": "Leon and Ashley are out\r\nof options."
+  },
+  {
+   "off": 1164580,
+   "len": 65,
+   "en": "Los Iluminados, ruled by\r\nthe parasites, wait in\r\nthe castle."
+  },
+  {
+   "off": 1164646,
+   "len": 55,
+   "en": "The two have stepped into\r\na vortex of madness."
+  },
+  {
+   "off": 1164702,
+   "len": 60,
+   "en": "A continuous blast is\r\nfollowed by stifling\r\nheat!"
+  },
+  {
+   "off": 1164763,
+   "len": 75,
+   "en": "The shell slams into the\r\ncastle gate, blowing it\r\nto rubble."
+  },
+  {
+   "off": 1164839,
+   "len": 82,
+   "en": "We won't be rescued if we\r\nstay here. We have to find\r\na way out somehow."
+  },
+  {
+   "off": 1164922,
+   "len": 69,
+   "en": "Leon exits the castle\r\nand sees Luis running\r\nand calling to him."
+  },
+  {
+   "off": 1164998,
+   "len": 30,
+   "en": "Got something for\r\nyou guys."
+  },
+  {
+   "off": 1165029,
+   "len": 62,
+   "en": "Luis checks his pockets\r\nfor something, but can't\r\nfind it."
+  },
+  {
+   "off": 1165092,
+   "len": 50,
+   "en": "Luis' face shifts from\r\nrelief to frustration."
+  },
+  {
+   "off": 1165143,
+   "len": 65,
+   "en": "Crap! Must've dropped the\r\ndrug while running from\r\nthose guys."
+  },
+  {
+   "off": 1165209,
+   "len": 6,
+   "en": "Drug?"
+  },
+  {
+   "off": 1165216,
+   "len": 84,
+   "en": "To stop your seizures,\r\nsince you're hosts. You\r\ncoughed up blood, right?"
+  },
+  {
+   "off": 1165301,
+   "len": 7,
+   "en": "Uh-huh."
+  },
+  {
+   "off": 1165309,
+   "len": 6,
+   "en": "Yes..."
+  },
+  {
+   "off": 1165316,
+   "len": 54,
+   "en": "Damn. The eggs hatched.\r\nWe don't have much time."
+  },
+  {
+   "off": 1165371,
+   "len": 27,
+   "en": "What are you talking about?"
+  },
+  {
+   "off": 1165399,
+   "len": 28,
+   "en": "I gotta go back and\r\nget it."
+  },
+  {
+   "off": 1165428,
+   "len": 13,
+   "en": "I'll go too."
+  },
+  {
+   "off": 1165442,
+   "len": 69,
+   "en": "You stay here with Leon.\r\nHe's better with ladies.\r\nI'm sure of it."
+  },
+  {
+   "off": 1165512,
+   "len": 15,
+   "en": "Why are you..."
+  },
+  {
+   "off": 1165528,
+   "len": 46,
+   "en": "Makes me feel better.\r\nLet's leave it at that."
+  },
+  {
+   "off": 1165575,
+   "len": 34,
+   "en": "Luis leaves Ashley and\r\nLeon."
+  },
+  {
+   "off": 1165610,
+   "len": 70,
+   "en": "Not just a parasite, but\r\nsomething that controls\r\nits host."
+  },
+  {
+   "off": 1165681,
+   "len": 47,
+   "en": "Luis definitely has\r\nsomething they want."
+  },
+  {
+   "off": 1165729,
+   "len": 35,
+   "en": "But why is he helping\r\nus?"
+  },
+  {
+   "off": 1165765,
+   "len": 60,
+   "en": "To break through the\r\ncastle gate... Can we\r\nuse this?"
+  },
+  {
+   "off": 1165826,
+   "len": 34,
+   "en": "Leon, can you really\r\nuse that?"
+  },
+  {
+   "off": 1165861,
+   "len": 56,
+   "en": "Don't worry. I'll stop\r\nthem. Ashley, get it\r\nready."
+  },
+  {
+   "off": 1165918,
+   "len": 14,
+   "en": "Okay, got it."
+  },
+  {
+   "off": 1165933,
+   "len": 33,
+   "en": "Ashley isn't near you."
+  },
+  {
+   "off": 1165967,
+   "len": 59,
+   "en": "This cannon works, but\r\nrequires manual operation."
+  },
+  {
+   "off": 1166027,
+   "len": 27,
+   "en": "Ask Ashley for help?"
+  },
+  {
+   "off": 1170933,
+   "len": 26,
+   "en": "Leon can't turn back."
+  },
+  {
+   "off": 1170960,
+   "len": 65,
+   "en": "You hear something moving\r\nbelow in the dungeon."
+  },
+  {
+   "off": 1171026,
+   "len": 54,
+   "en": "You used the Dungeon Key\r\nto unlock the door."
+  },
+  {
+   "off": 1171081,
+   "len": 46,
+   "en": "Locked. I need a key\r\nto open it."
+  },
+  {
+   "off": 1171128,
+   "len": 52,
+   "en": "Locked. Won't open until\r\nall foes are defeated."
+  },
+  {
+   "off": 1171181,
+   "len": 64,
+   "en": "Garrador, a monster with\r\nsewn eyelids, confronts\r\nLeon."
+  },
+  {
+   "off": 1171246,
+   "len": 82,
+   "en": "If Leon gets too close and\r\nmakes noise, the monster\r\nwill go into a rage."
+  },
+  {
+   "off": 1171329,
+   "len": 81,
+   "en": "It can't see Leon, so he\r\nmust dodge its claws and\r\nmake it hit the wall."
+  },
+  {
+   "off": 1171411,
+   "len": 56,
+   "en": "This thing... hunts by\r\nsound? In that case..."
+  },
+  {
+   "off": 1171468,
+   "len": 42,
+   "en": "...Gotta sneak past\r\nwithout a sound..."
+  },
+  {
+   "off": 1171511,
+   "len": 53,
+   "en": "The fire from the statue\r\nabove seems to be out."
+  },
+  {
+   "off": 1171565,
+   "len": 42,
+   "en": "Regroup with Ashley\r\nand head to the exit."
+  },
+  {
+   "off": 1171608,
+   "len": 45,
+   "en": "Leon must find Ashley\r\nbefore moving on."
+  },
+  {
+   "off": 1171654,
+   "len": 55,
+   "en": "Leon cannot proceed until\r\nthe fire is put out."
+  },
+  {
+   "off": 1171710,
+   "len": 65,
+   "en": "Leon enters the room to\r\nfind two fire-breathing\r\nstatues ahead!"
+  },
+  {
+   "off": 1171776,
+   "len": 69,
+   "en": "We need to find a way to\r\nextinguish this fire\r\nbefore moving on..."
+  },
+  {
+   "off": 1171846,
+   "len": 58,
+   "en": "There's a bell. Ringing it\r\nwill make a loud noise."
+  },
+  {
+   "off": 1171905,
+   "len": 40,
+   "en": "Are these... orders for\r\nthe followers?"
+  },
+  {
+   "off": 1171946,
+   "len": 49,
+   "en": "There's a memo here.\r\nLooks like Luis' writing."
+  },
+  {
+   "off": 1171996,
+   "len": 40,
+   "en": "A key is embedded inside\r\nthe painting."
+  },
+  {
+   "off": 1172037,
+   "len": 61,
+   "en": "Leon and Ashley manage to\r\nsneak inside the castle."
+  },
+  {
+   "off": 1172099,
+   "len": 70,
+   "en": "The castle is a complex\r\nmaze with many dangers\r\nlurking inside."
+  },
+  {
+   "off": 1172170,
+   "len": 72,
+   "en": "Unlike the village,\r\nenemies here are far\r\nsmarter and deadlier."
+  },
+  {
+   "off": 1172243,
+   "len": 70,
+   "en": "Leon knows saving and\r\nprotecting Ashley is his\r\nNo. 1 priority."
+  },
+  {
+   "off": 1172314,
+   "len": 62,
+   "en": "Yet something inside Leon\r\nis making him more\r\nviolent."
+  },
+  {
+   "off": 1172377,
+   "len": 74,
+   "en": "We can't let this go on\r\nany longer. We have to\r\nend this right here!"
+  },
+  {
+   "off": 1172452,
+   "len": 78,
+   "en": "With nowhere to run, Leon\r\nfights through the dead\r\nend and presses on."
+  },
+  {
+   "off": 1172531,
+   "len": 23,
+   "en": "Leon breaks the statue."
+  },
+  {
+   "off": 1175705,
+   "len": 69,
+   "en": "Leon can't turn back, and\r\nmust rescue Ashley to\r\nproceed."
+  },
+  {
+   "off": 1175775,
+   "len": 50,
+   "en": "You hear a mechanism\r\nmoving overhead."
+  },
+  {
+   "off": 1175826,
+   "len": 43,
+   "en": "The door is unlocked.\r\nYou can proceed."
+  },
+  {
+   "off": 1175870,
+   "len": 46,
+   "en": "Locked. I need a key\r\nto open it."
+  },
+  {
+   "off": 1175917,
+   "len": 30,
+   "en": "Ashley is captured again."
+  },
+  {
+   "off": 1175948,
+   "len": 89,
+   "en": "The cultists take Ashley\r\nto meet the others at the\r\nback of the castle."
+  },
+  {
+   "off": 1176038,
+   "len": 76,
+   "en": "Leon pushes past the\r\nGanados to save Ashley\r\nbefore the \"ritual\" begins."
+  },
+  {
+   "off": 1176115,
+   "len": 68,
+   "en": "Before long, Leon reaches\r\nthe tower where Ashley is\r\nbeing held."
+  },
+  {
+   "off": 1176184,
+   "len": 69,
+   "en": "Not only Los Iluminados\r\nguard this place, but\r\nGarradors as well."
+  },
+  {
+   "off": 1176254,
+   "len": 63,
+   "en": "Two of them at once.\r\nThis won't be a walk in\r\nthe park."
+  },
+  {
+   "off": 1176318,
+   "len": 66,
+   "en": "They haven't spotted me\r\nyet... My chance to deal\r\nsome damage."
+  },
+  {
+   "off": 1176385,
+   "len": 42,
+   "en": "The gatekeeper enters the\r\ncorridor."
+  },
+  {
+   "off": 1181443,
+   "len": 49,
+   "en": "When you defeat the\r\nleader, a key will drop."
+  },
+  {
+   "off": 1181493,
+   "len": 34,
+   "en": "Ashley, we need that key."
+  },
+  {
+   "off": 1181528,
+   "len": 15,
+   "en": "Okay, I'll try."
+  },
+  {
+   "off": 1181544,
+   "len": 43,
+   "en": "Leon reunites with Ashley\r\nat the exit."
+  },
+  {
+   "off": 1181588,
+   "len": 36,
+   "en": "Leon can't proceed without\r\nAshley."
+  },
+  {
+   "off": 1181625,
+   "len": 36,
+   "en": "Leon can't proceed without\r\nAshley."
+  },
+  {
+   "off": 1181662,
+   "len": 26,
+   "en": "Leon can't turn back."
+  },
+  {
+   "off": 1181689,
+   "len": 46,
+   "en": "Locked. I need a key\r\nto open it."
+  },
+  {
+   "off": 1181736,
+   "len": 49,
+   "en": "Ashley used the key.\r\nThe door is now open."
+  },
+  {
+   "off": 1181786,
+   "len": 57,
+   "en": "Leon! I got the key.\r\nLooks like we can leave\r\nnow!"
+  },
+  {
+   "off": 1181844,
+   "len": 73,
+   "en": "Leon enters the main hall\r\nto look for Ashley, and\r\nLuis rushes in."
+  },
+  {
+   "off": 1181918,
+   "len": 64,
+   "en": "Suddenly, Saddler's\r\ntentacle impales Luis\r\nthrough the chest."
+  },
+  {
+   "off": 1181983,
+   "len": 57,
+   "en": "The sample drops from\r\nLuis' hand into Saddler's\r\ngrasp."
+  },
+  {
+   "off": 1182041,
+   "len": 20,
+   "en": "Luis, hang in there."
+  },
+  {
+   "off": 1182062,
+   "len": 78,
+   "en": "I'm a researcher. Hired by\r\nSaddler. He found out what\r\nI was up to..."
+  },
+  {
+   "off": 1182141,
+   "len": 10,
+   "en": "Don't talk"
+  },
+  {
+   "off": 1182152,
+   "len": 7,
+   "en": "Here..."
+  },
+  {
+   "off": 1182160,
+   "len": 55,
+   "en": "Luis reaches into his\r\npocket and hands Leon\r\na drug."
+  },
+  {
+   "off": 1182216,
+   "len": 60,
+   "en": "This should suppress the\r\nparasite's growth.\r\nThe sample..."
+  },
+  {
+   "off": 1182277,
+   "len": 49,
+   "en": "Saddler took it. You have\r\nto get it back..."
+  },
+  {
+   "off": 1182327,
+   "len": 66,
+   "en": "Remember Leon... I was a\r\ncop too. That wasn't a\r\njoke..."
+  },
+  {
+   "off": 1182400,
+   "len": 80,
+   "en": "Luis is gone. Still, the\r\ndrug he gave Leon should\r\nbuy him some more time."
+  },
+  {
+   "off": 1182481,
+   "len": 38,
+   "en": "Leon finds Ashley below,\r\nunharmed."
+  },
+  {
+   "off": 1182520,
+   "len": 66,
+   "en": "Leon has to shoot the\r\nchains from above to\r\nfree Ashley."
+  },
+  {
+   "off": 1182587,
+   "len": 69,
+   "en": "I dread to think what'd\r\nhappen if they'd caught me\r\nbefore you did."
+  },
+  {
+   "off": 1182657,
+   "len": 28,
+   "en": "Ashley begins to calm\r\ndown."
+  },
+  {
+   "off": 1182686,
+   "len": 46,
+   "en": "Los Iluminados begin to\r\nfill the room."
+  },
+  {
+   "off": 1182733,
+   "len": 41,
+   "en": "Los Iluminados begin to\r\nsurround Ashley."
+  },
+  {
+   "off": 1182775,
+   "len": 73,
+   "en": "With no one to protect\r\nher, Ashley crouches with\r\nher hands on her head."
+  },
+  {
+   "off": 1182849,
+   "len": 19,
+   "en": "They want Ashley!"
+  },
+  {
+   "off": 1182869,
+   "len": 18,
+   "en": "Ashley, get back!"
+  },
+  {
+   "off": 1182888,
+   "len": 31,
+   "en": "Leon manages to rescue\r\nAshley."
+  },
+  {
+   "off": 1182926,
+   "len": 86,
+   "en": "Ashley opens the door to\r\nLeon waiting outside, and\r\nthrows herself into his\r\narms."
+  },
+  {
+   "off": 1183013,
+   "len": 85,
+   "en": "After so long, the two\r\nreunite, having survived\r\nso much together."
+  },
+  {
+   "off": 1183099,
+   "len": 24,
+   "en": "Ashley! You're okay."
+  },
+  {
+   "off": 1183124,
+   "len": 17,
+   "en": "Sorry if I..."
+  },
+  {
+   "off": 1183142,
+   "len": 26,
+   "en": "Don't worry about it."
+  },
+  {
+   "off": 1183177,
+   "len": 20,
+   "en": "Come on, let's go."
+  },
+  {
+   "off": 1187993,
+   "len": 46,
+   "en": "Leon climbs onto El\r\nGigante from behind."
+  },
+  {
+   "off": 1188040,
+   "len": 58,
+   "en": "Leon slashes the tentacle\r\ncoming from El Gigante's\r\nback!"
+  },
+  {
+   "off": 1188099,
+   "len": 66,
+   "en": "The pit under El Gigante\r\nopens, swallowing it in\r\nmolten iron."
+  },
+  {
+   "off": 1188166,
+   "len": 50,
+   "en": "The furnace hatch closed\r\nautomatically."
+  },
+  {
+   "off": 1188217,
+   "len": 50,
+   "en": "The furnace hatch closed\r\nautomatically."
+  },
+  {
+   "off": 1188268,
+   "len": 76,
+   "en": "If you time it right, you\r\ncan drop El Gigante\r\nthrough that hatch."
+  },
+  {
+   "off": 1188345,
+   "len": 26,
+   "en": "Leon can't turn back."
+  },
+  {
+   "off": 1188372,
+   "len": 42,
+   "en": "Locked. Something is\r\nblocking it."
+  },
+  {
+   "off": 1188415,
+   "len": 57,
+   "en": "Leon pulls the lever.\r\nThe furnace hatch opens!"
+  },
+  {
+   "off": 1188473,
+   "len": 56,
+   "en": "The safety lock keeps the\r\nlever from moving."
+  },
+  {
+   "off": 1188530,
+   "len": 91,
+   "en": "Leon and Ashley search for\r\na castle exit once more,\r\nbut the enemy lies in wait."
+  },
+  {
+   "off": 1188622,
+   "len": 45,
+   "en": "In an instant, Ashley is\r\ncaptured again."
+  },
+  {
+   "off": 1188668,
+   "len": 78,
+   "en": "In pursuit, Leon falls\r\ninto a trap and drops to\r\nthe castle depths."
+  },
+  {
+   "off": 1188747,
+   "len": 34,
+   "en": "Won't fall for that old\r\ntrick."
+  },
+  {
+   "off": 1188782,
+   "len": 28,
+   "en": "Hang on, Ashley, I'm coming!"
+  },
+  {
+   "off": 1188811,
+   "len": 57,
+   "en": "Waiting for Leon in the\r\ndepths are two El\r\nGigantes."
+  },
+  {
+   "off": 1188869,
+   "len": 54,
+   "en": "A 2-on-1 fight is\r\ndefinitely not fair."
+  },
+  {
+   "off": 1188924,
+   "len": 30,
+   "en": "Looks like the\r\nfurnace..."
+  },
+  {
+   "off": 1188955,
+   "len": 34,
+   "en": "Leon enters the furnace\r\narea."
+  },
+  {
+   "off": 1195879,
+   "len": 26,
+   "en": "Leon can't turn back."
+  },
+  {
+   "off": 1195906,
+   "len": 47,
+   "en": "Locked. It was open just\r\na moment ago..."
+  },
+  {
+   "off": 1195954,
+   "len": 66,
+   "en": "The liquid nitrogen tank\r\nlooks fragile enough to\r\nbreak."
+  },
+  {
+   "off": 1196021,
+   "len": 63,
+   "en": "Leon quickly shatters the\r\nliquid nitrogen tank."
+  },
+  {
+   "off": 1196085,
+   "len": 57,
+   "en": "Liquid nitrogen starts\r\nspraying out violently!"
+  },
+  {
+   "off": 1196143,
+   "len": 40,
+   "en": "A scribbled memo lies on\r\nthe floor."
+  },
+  {
+   "off": 1196184,
+   "len": 19,
+   "en": "The door unlocked."
+  },
+  {
+   "off": 1196204,
+   "len": 45,
+   "en": "As Leon shuts the door,\r\nsomething drops."
+  },
+  {
+   "off": 1196250,
+   "len": 48,
+   "en": "It resembles a thick-\r\nshelled insect."
+  },
+  {
+   "off": 1196299,
+   "len": 59,
+   "en": "It shows high intelligence\r\nand lightning-fast\r\nreflexes."
+  },
+  {
+   "off": 1196359,
+   "len": 29,
+   "en": "The deadly assassin\r\nVerdugo."
+  },
+  {
+   "off": 1196389,
+   "len": 40,
+   "en": "This guy is unlike\r\nanything before..."
+  },
+  {
+   "off": 1196430,
+   "len": 74,
+   "en": "But I've come too far to\r\ngive up now. I have to\r\nsave Ashley!"
+  },
+  {
+   "off": 1196505,
+   "len": 18,
+   "en": "Elevator arrived."
+  },
+  {
+   "off": 1196524,
+   "len": 24,
+   "en": "Leon boards the lift."
+  },
+  {
+   "off": 1196549,
+   "len": 32,
+   "en": "This is the elevator\r\nswitch."
+  },
+  {
+   "off": 1196582,
+   "len": 52,
+   "en": "No power? The elevator\r\nwon't respond..."
+  },
+  {
+   "off": 1196635,
+   "len": 32,
+   "en": "The elevator isn't here\r\nyet..."
+  },
+  {
+   "off": 1196668,
+   "len": 50,
+   "en": "Leon turns on the main\r\npower control unit."
+  },
+  {
+   "off": 1196719,
+   "len": 68,
+   "en": "Looks like it'll take\r\nabout 4 minutes for the\r\nelevator to arrive."
+  },
+  {
+   "off": 1196788,
+   "len": 35,
+   "en": "No good, it still won't\r\nopen."
+  },
+  {
+   "off": 1196824,
+   "len": 15,
+   "en": "It's locked."
+  },
+  {
+   "off": 1196840,
+   "len": 76,
+   "en": "The area is sealed\r\ntemporarily while power\r\nrestores to the elevator."
+  },
+  {
+   "off": 1196917,
+   "len": 52,
+   "en": "It will take some time\r\nbefore the doors reopen."
+  },
+  {
+   "off": 1196970,
+   "len": 40,
+   "en": "The worn-down elevator\r\ndescends slowly."
+  },
+  {
+   "off": 1197011,
+   "len": 61,
+   "en": "What on earth awaits Leon\r\ndown in this old castle?"
+  },
+  {
+   "off": 1197073,
+   "len": 55,
+   "en": "Can Leon save Ashley and\r\nescape this nightmare?"
+  },
+  {
+   "off": 1197129,
+   "len": 32,
+   "en": "Religious cult Los\r\nIluminados."
+  },
+  {
+   "off": 1197162,
+   "len": 62,
+   "en": "If ignored, they could\r\ncause a global bio-\r\nhazard."
+  },
+  {
+   "off": 1197225,
+   "len": 67,
+   "en": "That's why we have no\r\nchoice but to stop them\r\nbefore it worsens."
+  },
+  {
+   "off": 1197293,
+   "len": 41,
+   "en": "Leon's demeanor shifts to\r\ndetermination."
+  },
+  {
+   "off": 1197335,
+   "len": 80,
+   "en": "No matter how bad things\r\nget, Leon never gives up.\r\nThat is his strength."
+  },
+  {
+   "off": 1197416,
+   "len": 76,
+   "en": "Save Ashley... Crush\r\nSaddler's dreams...\r\nLeon's fight continues."
+  },
+  {
+   "off": 1197493,
+   "len": 43,
+   "en": "Hang in there, Ashley.\r\nI'm coming for you."
+  },
+  {
+   "off": 1197537,
+   "len": 37,
+   "en": "Elevator power is now\r\nactivated."
+  },
+  {
+   "off": 1206086,
+   "len": 15,
+   "en": "Action: Take"
+  },
+  {
+   "off": 1206102,
+   "len": 16,
+   "en": "Action: Check"
+  },
+  {
+   "off": 1206119,
+   "len": 13,
+   "en": "Action: Open"
+  },
+  {
+   "off": 1206133,
+   "len": 13,
+   "en": "Action: Climb"
+  },
+  {
+   "off": 1206147,
+   "len": 14,
+   "en": "Action: Down"
+  },
+  {
+   "off": 1206162,
+   "len": 16,
+   "en": "Action: Push"
+  },
+  {
+   "off": 1206179,
+   "len": 23,
+   "en": "Action: Set ladder"
+  },
+  {
+   "off": 1206203,
+   "len": 15,
+   "en": "Action: Fight"
+  },
+  {
+   "off": 1206219,
+   "len": 14,
+   "en": "Action: Jump"
+  },
+  {
+   "off": 1206234,
+   "len": 13,
+   "en": "Action: Grab"
+  },
+  {
+   "off": 1206248,
+   "len": 14,
+   "en": "Action: Use"
+  },
+  {
+   "off": 1206263,
+   "len": 15,
+   "en": "Action: Climb"
+  },
+  {
+   "off": 1206279,
+   "len": 13,
+   "en": "Action: Leap"
+  },
+  {
+   "off": 1206293,
+   "len": 14,
+   "en": "Action: Kick"
+  },
+  {
+   "off": 1206308,
+   "len": 16,
+   "en": "Action: Dodge"
+  },
+  {
+   "off": 1206325,
+   "len": 15,
+   "en": "Action: Duck"
+  },
+  {
+   "off": 1206438,
+   "len": 17,
+   "en": "Got %d PTAS"
+  },
+  {
+   "off": 1206456,
+   "len": 26,
+   "en": "Can be taken. Take it?"
+  },
+  {
+   "off": 1206483,
+   "len": 10,
+   "en": "acquired"
+  },
+  {
+   "off": 1206494,
+   "len": 11,
+   "en": "%s(%d shot)"
+  },
+  {
+   "off": 1206506,
+   "len": 3,
+   "en": "YES"
+  },
+  {
+   "off": 1206510,
+   "len": 4,
+   "en": "NO"
+  },
+  {
+   "off": 1206515,
+   "len": 4,
+   "en": "USE"
+  },
+  {
+   "off": 1206520,
+   "len": 28,
+   "en": "Your inventory is full!"
+  }
+ ]
+}

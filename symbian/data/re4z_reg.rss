@@ -1,0 +1,10 @@
+#include <appinfo.rh>
+#include <re4z.rsg>
+UID2 KUidAppRegistrationResourceFile
+UID3 0xE0A7B007
+RESOURCE APP_REGISTRATION_INFO
+{
+    app_file = "re4z";
+    localisable_resource_file = "\\resource\\apps\\re4z";
+    localisable_resource_id = R_RE4Z_LOCALISABLE_APP_INFO;
+}

@@ -1,0 +1,27 @@
+&EN
+#{"Resident Evil 4 Zeebo (E6 VGA)"},(0xE0A7B007),1,0,0
+%{"Dafidz ID"}
+:"Dafidz ID"
+[0x102032BE], 0, 0, 0, {"S60ProductID"}
+[0x102752AE], 0, 0, 0, {"S60ProductID"}
+[0x1028315F], 0, 0, 0, {"S60ProductID"}
+[0x20022E6D], 0, 0, 0, {"Symbian^3ProductID"}
+"/home/df/symbian/sdks/s60_32/epoc32/release/gcce/urel/re4z.exe" - "!:\sys\bin\re4z.exe"
+"/home/df/symbian/sdks/s60_32/epoc32/data/z/resource/apps/re4z.rsc" - "!:\resource\apps\re4z.rsc"
+"/home/df/symbian/sdks/s60_32/epoc32/data/z/resource/apps/re4z_aif.mbm" - "!:\resource\apps\re4z_aif.mbm"
+"/home/df/symbian/sdks/s60_32/epoc32/data/z/private/10003a3f/apps/re4z_reg.rsc" - "!:\private\10003a3f\import\apps\re4z_reg.rsc"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/bio4_brew.mod" - "!:\data\re4z\bio4_brew.mod"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_base.h2z" - "!:\data\re4z\3d_base.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg01.h2z" - "!:\data\re4z\3d_stg01.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg02_00.h2z" - "!:\data\re4z\3d_stg02_00.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg03_00.h2z" - "!:\data\re4z\3d_stg03_00.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg04_00.h2z" - "!:\data\re4z\3d_stg04_00.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg05_00.h2z" - "!:\data\re4z\3d_stg05_00.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg06_00.h2z" - "!:\data\re4z\3d_stg06_00.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg07_00.h2z" - "!:\data\re4z\3d_stg07_00.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg08_00.h2z" - "!:\data\re4z\3d_stg08_00.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg09_00.h2z" - "!:\data\re4z\3d_stg09_00.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg10_00.h2z" - "!:\data\re4z\3d_stg10_00.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg11_00.h2z" - "!:\data\re4z\3d_stg11_00.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/3d_stg12_00.h2z" - "!:\data\re4z\3d_stg12_00.h2z"
+"/home/df/agy/rezeebo/symbian/sis/gamedata/common.h2z" - "!:\data\re4z\common.h2z"
